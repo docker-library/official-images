@@ -4,21 +4,32 @@ Maintainers: Kunal Mehta <legoktm@debian.org> (@legoktm),
              Sam Reed <reedy@wikimedia.org> (@reedy)
 GitRepo: https://github.com/wikimedia/mediawiki-docker.git
 GitFetch: refs/heads/main
-GitCommit: 2acb9f3d4a7f06ed6cffbc3452dbb4d3c54a249b
+GitCommit: 3dcaeda4341f68d7da73c0a1fb144d4630b9e2a9
 Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, ppc64le
 
-# current stable version
-Tags: 1.46.4, 1.46, latest, stable
+# lts version; supported until end of November 2029
+Tags: 1.47.0, 1.47, lts, latest, stable
+Directory: 1.47/apache
+
+Tags: 1.47.0-fpm, 1.47-fpm, lts-fpm, stable-fpm
+Directory: 1.47/fpm
+
+Tags: 1.47.0-fpm-alpine, 1.47-fpm-alpine, lts-fpm-alpine, stable-fpm-alpine
+Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le
+Directory: 1.47/fpm-alpine
+
+# legacy stable version; supported until end of July 2027
+Tags: 1.46.4, 1.46
 Directory: 1.46/apache
 
-Tags: 1.46.4-fpm, 1.46-fpm, stable-fpm
+Tags: 1.46.4-fpm, 1.46-fpm
 Directory: 1.46/fpm
 
-Tags: 1.46.4-fpm-alpine, 1.46-fpm-alpine, stable-fpm-alpine
+Tags: 1.46.4-fpm-alpine, 1.46-fpm-alpine
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le
 Directory: 1.46/fpm-alpine
 
-# legacy stable version
+# legacy stable version; supported until end of December 2026
 Tags: 1.45.8, 1.45
 Directory: 1.45/apache
 
@@ -29,13 +40,13 @@ Tags: 1.45.8-fpm-alpine, 1.45-fpm-alpine
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le
 Directory: 1.45/fpm-alpine
 
-# current lts version
-Tags: 1.43.13, 1.43, lts
+# legacy lts version; supported until end of December 2027
+Tags: 1.43.13, 1.43
 Directory: 1.43/apache
 
-Tags: 1.43.13-fpm, 1.43-fpm, lts-fpm
+Tags: 1.43.13-fpm, 1.43-fpm
 Directory: 1.43/fpm
 
-Tags: 1.43.13-fpm-alpine, 1.43-fpm-alpine, lts-fpm-alpine
+Tags: 1.43.13-fpm-alpine, 1.43-fpm-alpine
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le
 Directory: 1.43/fpm-alpine
