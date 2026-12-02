@@ -5,30 +5,33 @@ dir="$(dirname "$(readlink -f "$BASH_SOURCE")")"
 
 image="$1"
 
-dbImage='mysql:lts'
+dbImage='mariadb:lts'
 # ensure the dbImage is ready and available
 if ! docker image inspect "$dbImage" &> /dev/null; then
 	docker pull "$dbImage" > /dev/null
 fi
+dbPass="test-$RANDOM-password-$RANDOM-$$"
+dbName="test-$RANDOM-db"
+dbUsr="test-$RANDOM-db"
 
 # Create an instance of the container-under-test
-mysqlCid="$(docker run -d \
+dbCid="$(docker run -d \
 	-e MYSQL_RANDOM_ROOT_PASSWORD=true \
-	-e MYSQL_DATABASE=monica \
-	-e MYSQL_USER=monica \
-	-e MYSQL_PASSWORD=secret \
+	-e MYSQL_DATABASE="$dbName" \
+	-e MYSQL_USER="$dbUsr" \
+	-e MYSQL_PASSWORD="$dbPass" \
 	"$dbImage")"
-trap "docker rm -vf $mysqlCid > /dev/null" EXIT
+trap "docker rm -vf $dbCid > /dev/null" EXIT
 
 cid="$(docker run -d \
-	--link "$mysqlCid":mysql \
-	-e DB_HOST=mysql \
+	--link "$dbCid":db \
+	-e DB_HOST=db \
 	-e DB_CONNECTION=mysql \
-	-e DB_DATABASE=monica \
-	-e DB_USERNAME=monica \
-	-e DB_PASSWORD=secret \
+	-e DB_DATABASE="$dbName" \
+	-e DB_USERNAME="$dbUsr" \
+	-e DB_PASSWORD="$dbPass" \
 	"$image")"
-trap "docker rm -vf $cid $mysqlCid > /dev/null" EXIT
+trap "docker rm -vf $cid $dbCid > /dev/null" EXIT
 
 _artisan() {
 	docker exec "$cid" php artisan "$@"
@@ -58,5 +61,5 @@ _artisan_test() {
 . "$dir/../../retry.sh" --tries 30 '_migrate_done'
 
 # Check if installation is complete
-_artisan monica:getversion > /dev/null
+_artisan db:show > /dev/null
 . "$dir/../../retry.sh" --tries 5 -- _artisan_test 'No scheduled commands are ready to run.' schedule:run
