@@ -1,6 +1,26 @@
 Maintainers: Christoph Langer <sapmachine@sap.com> (@realclanger), Arno Zeller <sapmachine@sap.com> (@ArnoZeller)
 GitRepo: https://github.com/SAP/SapMachine-infrastructure.git
 
+Tags: jre-headless-ubuntu-resolute, jre-headless-ubuntu-26.04, 27-jre-headless-ubuntu-resolute, 27-jre-headless-ubuntu-26.04, 27.0.1.1-jre-headless-ubuntu-resolute, 27.0.1.1-jre-headless-ubuntu-26.04
+Architectures: amd64, arm64v8, ppc64le
+GitCommit: 1848ba2835ccd486366932f070dd4d0ac4782b23
+Directory: dockerfiles/27/ubuntu/26_04/jre-headless
+
+Tags: jre-ubuntu-resolute, jre-ubuntu-26.04, 27-jre-ubuntu-resolute, 27-jre-ubuntu-26.04, 27.0.1.1-jre-ubuntu-resolute, 27.0.1.1-jre-ubuntu-26.04
+Architectures: amd64, arm64v8, ppc64le
+GitCommit: 1848ba2835ccd486366932f070dd4d0ac4782b23
+Directory: dockerfiles/27/ubuntu/26_04/jre
+
+Tags: jdk-headless-ubuntu-resolute, jdk-headless-ubuntu-26.04, 27-jdk-headless-ubuntu-resolute, 27-jdk-headless-ubuntu-26.04, 27.0.1.1-jdk-headless-ubuntu-resolute, 27.0.1.1-jdk-headless-ubuntu-26.04
+Architectures: amd64, arm64v8, ppc64le
+GitCommit: 1848ba2835ccd486366932f070dd4d0ac4782b23
+Directory: dockerfiles/27/ubuntu/26_04/jdk-headless
+
+Tags: ubuntu-resolute, ubuntu-26.04, jdk-ubuntu-resolute, jdk-ubuntu-26.04, 27-ubuntu-resolute, 27-ubuntu-26.04, 27-jdk-ubuntu-resolute, 27-jdk-ubuntu-26.04, 27.0.1.1-ubuntu-resolute, 27.0.1.1-ubuntu-26.04, 27.0.1.1-jdk-ubuntu-resolute, 27.0.1.1-jdk-ubuntu-26.04
+Architectures: amd64, arm64v8, ppc64le
+GitCommit: 1848ba2835ccd486366932f070dd4d0ac4782b23
+Directory: dockerfiles/27/ubuntu/26_04/jdk
+
 Tags: jre-headless, jre-headless-ubuntu, 27-jre-headless, 27-jre-headless-ubuntu, 27.0.1.1-jre-headless, 27.0.1.1-jre-headless-ubuntu, jre-headless-ubuntu-noble, jre-headless-ubuntu-24.04, 27-jre-headless-ubuntu-noble, 27-jre-headless-ubuntu-24.04, 27.0.1.1-jre-headless-ubuntu-noble, 27.0.1.1-jre-headless-ubuntu-24.04
 Architectures: amd64, arm64v8, ppc64le
 GitCommit: d035be18175ab37c5db86b23424fab81dcc1c8f9
@@ -80,6 +100,26 @@ Tags: alpine-3.21, jdk-alpine-3.21, 27-alpine-3.21, 27-jdk-alpine-3.21, 27.0.1.1
 Architectures: amd64
 GitCommit: d035be18175ab37c5db86b23424fab81dcc1c8f9
 Directory: dockerfiles/27/alpine/3_21/jdk
+
+Tags: lts-jre-headless-ubuntu-resolute, lts-jre-headless-ubuntu-26.04, 25-jre-headless-ubuntu-resolute, 25-jre-headless-ubuntu-26.04, 25.0.5.1-jre-headless-ubuntu-resolute, 25.0.5.1-jre-headless-ubuntu-26.04
+Architectures: amd64, arm64v8, ppc64le
+GitCommit: d118999abbccbcb12293cf5304fe40eadd3ec6aa
+Directory: dockerfiles/25/ubuntu/26_04/jre-headless
+
+Tags: lts-jre-ubuntu-resolute, lts-jre-ubuntu-26.04, 25-jre-ubuntu-resolute, 25-jre-ubuntu-26.04, 25.0.5.1-jre-ubuntu-resolute, 25.0.5.1-jre-ubuntu-26.04
+Architectures: amd64, arm64v8, ppc64le
+GitCommit: d118999abbccbcb12293cf5304fe40eadd3ec6aa
+Directory: dockerfiles/25/ubuntu/26_04/jre
+
+Tags: lts-jdk-headless-ubuntu-resolute, lts-jdk-headless-ubuntu-26.04, 25-jdk-headless-ubuntu-resolute, 25-jdk-headless-ubuntu-26.04, 25.0.5.1-jdk-headless-ubuntu-resolute, 25.0.5.1-jdk-headless-ubuntu-26.04
+Architectures: amd64, arm64v8, ppc64le
+GitCommit: d118999abbccbcb12293cf5304fe40eadd3ec6aa
+Directory: dockerfiles/25/ubuntu/26_04/jdk-headless
+
+Tags: lts-ubuntu-resolute, lts-ubuntu-26.04, lts-jdk-ubuntu-resolute, lts-jdk-ubuntu-26.04, 25-ubuntu-resolute, 25-ubuntu-26.04, 25-jdk-ubuntu-resolute, 25-jdk-ubuntu-26.04, 25.0.5.1-ubuntu-resolute, 25.0.5.1-ubuntu-26.04, 25.0.5.1-jdk-ubuntu-resolute, 25.0.5.1-jdk-ubuntu-26.04
+Architectures: amd64, arm64v8, ppc64le
+GitCommit: d118999abbccbcb12293cf5304fe40eadd3ec6aa
+Directory: dockerfiles/25/ubuntu/26_04/jdk
 
 Tags: 25-jre-headless, 25-jre-headless-ubuntu, 25.0.5.1-jre-headless, 25.0.5.1-jre-headless-ubuntu, lts-jre-headless-ubuntu, lts-jre-headless-ubuntu-noble, lts-jre-headless-ubuntu-24.04, 25-jre-headless-ubuntu-noble, 25-jre-headless-ubuntu-24.04, 25.0.5.1-jre-headless-ubuntu-noble, 25.0.5.1-jre-headless-ubuntu-24.04
 Architectures: amd64, arm64v8, ppc64le
@@ -161,6 +201,26 @@ Architectures: amd64
 GitCommit: 8ac135207b87fd6ce5a522daedbd57b9d7c77872
 Directory: dockerfiles/25/alpine/3_21/jdk
 
+Tags: 21-jre-headless-ubuntu-resolute, 21-jre-headless-ubuntu-26.04, 21.0.13.1-jre-headless-ubuntu-resolute, 21.0.13.1-jre-headless-ubuntu-26.04
+Architectures: amd64, arm64v8, ppc64le
+GitCommit: 89c9270eba3d60c9090b21ff740704d0f273258c
+Directory: dockerfiles/21/ubuntu/26_04/jre-headless
+
+Tags: 21-jre-ubuntu-resolute, 21-jre-ubuntu-26.04, 21.0.13.1-jre-ubuntu-resolute, 21.0.13.1-jre-ubuntu-26.04
+Architectures: amd64, arm64v8, ppc64le
+GitCommit: 89c9270eba3d60c9090b21ff740704d0f273258c
+Directory: dockerfiles/21/ubuntu/26_04/jre
+
+Tags: 21-jdk-headless-ubuntu-resolute, 21-jdk-headless-ubuntu-26.04, 21.0.13.1-jdk-headless-ubuntu-resolute, 21.0.13.1-jdk-headless-ubuntu-26.04
+Architectures: amd64, arm64v8, ppc64le
+GitCommit: 89c9270eba3d60c9090b21ff740704d0f273258c
+Directory: dockerfiles/21/ubuntu/26_04/jdk-headless
+
+Tags: 21-ubuntu-resolute, 21-ubuntu-26.04, 21-jdk-ubuntu-resolute, 21-jdk-ubuntu-26.04, 21.0.13.1-ubuntu-resolute, 21.0.13.1-ubuntu-26.04, 21.0.13.1-jdk-ubuntu-resolute, 21.0.13.1-jdk-ubuntu-26.04
+Architectures: amd64, arm64v8, ppc64le
+GitCommit: 89c9270eba3d60c9090b21ff740704d0f273258c
+Directory: dockerfiles/21/ubuntu/26_04/jdk
+
 Tags: 21-jre-headless, 21-jre-headless-ubuntu, 21.0.13.1-jre-headless, 21.0.13.1-jre-headless-ubuntu, 21-jre-headless-ubuntu-noble, 21-jre-headless-ubuntu-24.04, 21.0.13.1-jre-headless-ubuntu-noble, 21.0.13.1-jre-headless-ubuntu-24.04
 Architectures: amd64, arm64v8, ppc64le
 GitCommit: 8a42c854ac725d94b98c5b9042d331a3038a132f
@@ -240,6 +300,26 @@ Tags: 21-alpine-3.21, 21-jdk-alpine-3.21, 21.0.13.1-alpine-3.21, 21.0.13.1-jdk-a
 Architectures: amd64
 GitCommit: 8a42c854ac725d94b98c5b9042d331a3038a132f
 Directory: dockerfiles/21/alpine/3_21/jdk
+
+Tags: 17-jre-headless-ubuntu-resolute, 17-jre-headless-ubuntu-26.04, 17.0.21.1-jre-headless-ubuntu-resolute, 17.0.21.1-jre-headless-ubuntu-26.04
+Architectures: amd64
+GitCommit: 2b9cbf2b7cbe8ade83467dd55cdbc021209abb19
+Directory: dockerfiles/17/ubuntu/26_04/jre-headless
+
+Tags: 17-jre-ubuntu-resolute, 17-jre-ubuntu-26.04, 17.0.21.1-jre-ubuntu-resolute, 17.0.21.1-jre-ubuntu-26.04
+Architectures: amd64
+GitCommit: 2b9cbf2b7cbe8ade83467dd55cdbc021209abb19
+Directory: dockerfiles/17/ubuntu/26_04/jre
+
+Tags: 17-jdk-headless-ubuntu-resolute, 17-jdk-headless-ubuntu-26.04, 17.0.21.1-jdk-headless-ubuntu-resolute, 17.0.21.1-jdk-headless-ubuntu-26.04
+Architectures: amd64
+GitCommit: 2b9cbf2b7cbe8ade83467dd55cdbc021209abb19
+Directory: dockerfiles/17/ubuntu/26_04/jdk-headless
+
+Tags: 17-ubuntu-resolute, 17-ubuntu-26.04, 17-jdk-ubuntu-resolute, 17-jdk-ubuntu-26.04, 17.0.21.1-ubuntu-resolute, 17.0.21.1-ubuntu-26.04, 17.0.21.1-jdk-ubuntu-resolute, 17.0.21.1-jdk-ubuntu-26.04
+Architectures: amd64
+GitCommit: 2b9cbf2b7cbe8ade83467dd55cdbc021209abb19
+Directory: dockerfiles/17/ubuntu/26_04/jdk
 
 Tags: 17-jre-headless, 17-jre-headless-ubuntu, 17.0.21.1-jre-headless, 17.0.21.1-jre-headless-ubuntu, 17-jre-headless-ubuntu-noble, 17-jre-headless-ubuntu-24.04, 17.0.21.1-jre-headless-ubuntu-noble, 17.0.21.1-jre-headless-ubuntu-24.04
 Architectures: amd64
