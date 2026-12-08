@@ -15,7 +15,7 @@ Maintainers: Amazon Corretto Team <corretto-team@amazon.com> (@corretto),
              Satyen Subramaniam <satyenme@amazon.com> (@satyenme)
 GitRepo: https://github.com/corretto/corretto-docker.git
 GitFetch: refs/heads/main
-GitCommit: f649691faabf97452b803d90443389db33112b91
+GitCommit: 08587c32cf4240f931347e175fd46c8c60a4c1ce
 
 Tags: 8-al2, 8u514-al2, 8-al2-full, 8-al2-jdk, 8-al2-generic, 8u514-al2-generic, 8-al2-generic-jdk
 Architectures: amd64, arm64v8
@@ -44,14 +44,6 @@ Directory: 8/jre/al2
 Tags: 8-al2-native-jdk, 8u514-al2-native-jdk
 Architectures: amd64, arm64v8
 Directory: 8/jdk/al2
-
-Tags: 8-alpine3.21, 8u514-alpine3.21, 8-alpine3.21-full, 8-alpine3.21-jdk
-Architectures: amd64, arm64v8
-Directory: 8/jdk/alpine/3.21
-
-Tags: 8-alpine3.21-jre, 8u514-alpine3.21-jre
-Architectures: amd64, arm64v8
-Directory: 8/jre/alpine/3.21
 
 Tags: 8-alpine3.22, 8u514-alpine3.22, 8-alpine3.22-full, 8-alpine3.22-jdk
 Architectures: amd64, arm64v8
@@ -113,10 +105,6 @@ Tags: 11-al2-native-jdk, 11.0.33-al2-native-jdk
 Architectures: amd64, arm64v8
 Directory: 11/jdk/al2
 
-Tags: 11-alpine3.21, 11.0.33-alpine3.21, 11-alpine3.21-full, 11-alpine3.21-jdk
-Architectures: amd64, arm64v8
-Directory: 11/jdk/alpine/3.21
-
 Tags: 11-alpine3.22, 11.0.33-alpine3.22, 11-alpine3.22-full, 11-alpine3.22-jdk
 Architectures: amd64, arm64v8
 Directory: 11/jdk/alpine/3.22
@@ -169,10 +157,6 @@ Tags: 17-al2-native-jdk, 17.0.21-al2-native-jdk
 Architectures: amd64, arm64v8
 Directory: 17/jdk/al2
 
-Tags: 17-alpine3.21, 17.0.21-alpine3.21, 17-alpine3.21-full, 17-alpine3.21-jdk
-Architectures: amd64, arm64v8
-Directory: 17/jdk/alpine/3.21
-
 Tags: 17-alpine3.22, 17.0.21-alpine3.22, 17-alpine3.22-full, 17-alpine3.22-jdk
 Architectures: amd64, arm64v8
 Directory: 17/jdk/alpine/3.22
@@ -213,10 +197,6 @@ Tags: 21-al2027-headful, 21.0.13-al2027-headful
 Architectures: amd64, arm64v8
 Directory: 21/headful/al2027
 
-Tags: 21-alpine3.21, 21.0.13-alpine3.21, 21-alpine3.21-full, 21-alpine3.21-jdk
-Architectures: amd64, arm64v8
-Directory: 21/jdk/alpine/3.21
-
 Tags: 21-alpine3.22, 21.0.13-alpine3.22, 21-alpine3.22-full, 21-alpine3.22-jdk
 Architectures: amd64, arm64v8
 Directory: 21/jdk/alpine/3.22
@@ -253,10 +233,6 @@ Tags: 25-al2027-headful, 25.0.5-al2027-headful
 Architectures: amd64, arm64v8
 Directory: 25/headful/al2027
 
-Tags: 25-alpine3.21, 25.0.5-alpine3.21, 25-alpine3.21-full, 25-alpine3.21-jdk
-Architectures: amd64, arm64v8
-Directory: 25/jdk/alpine/3.21
-
 Tags: 25-alpine3.22, 25.0.5-alpine3.22, 25-alpine3.22-full, 25-alpine3.22-jdk
 Architectures: amd64, arm64v8
 Directory: 25/jdk/alpine/3.22
@@ -292,10 +268,6 @@ Directory: 27/headless/al2027
 Tags: 27-al2027-headful, 27.0.1-al2027-headful
 Architectures: amd64, arm64v8
 Directory: 27/headful/al2027
-
-Tags: 27-alpine3.21, 27.0.1-alpine3.21, 27-alpine3.21-full, 27-alpine3.21-jdk
-Architectures: amd64, arm64v8
-Directory: 27/jdk/alpine/3.21
 
 Tags: 27-alpine3.22, 27.0.1-alpine3.22, 27-alpine3.22-full, 27-alpine3.22-jdk
 Architectures: amd64, arm64v8
