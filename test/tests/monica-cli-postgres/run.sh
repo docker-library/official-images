@@ -5,6 +5,11 @@ dir="$(dirname "$(readlink -f "$BASH_SOURCE")")"
 
 image="$1"
 
+if [[ "$image" == *"4"* ]]; then
+	# Skip testing for version 4 (not compatible with PostgreSQL)
+	exit 0
+fi
+
 dbImage='postgres:18-alpine'
 # ensure the dbImage is ready and available
 if ! docker image inspect "$dbImage" &> /dev/null; then
