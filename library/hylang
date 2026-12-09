@@ -1,6 +1,6 @@
 Maintainers: Paul Tagliamonte <paultag@hylang.org> (@paultag), Hy Docker Team (@hylang/docker)
 GitRepo: https://github.com/hylang/docker-hylang.git
-GitCommit: 8e93d2125c350880c6b843bdc8a2c316cf77dd57
+GitCommit: 0da209cc0fa6dc06c58d4d85a662f3ec40f1cdab
 
 Tags: 1.3.1-python3.15-trixie, 1.3-python3.15-trixie, 1-python3.15-trixie, python3.15-trixie, 1.3.1-trixie, 1.3-trixie, 1-trixie, trixie
 SharedTags: 1.3.1-python3.15, 1.3-python3.15, 1-python3.15, python3.15, 1.3.1, 1.3, 1, latest
@@ -111,44 +111,23 @@ Tags: 1.3.1-python3.11-alpine3.24, 1.3-python3.11-alpine3.24, 1-python3.11-alpin
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
 Directory: latest/python3.11-alpine3.24
 
-Tags: 1.3.1-pypy3.12-trixie, 1.3-pypy3.12-trixie, 1-pypy3.12-trixie, pypy3.12-trixie
-SharedTags: 1.3.1-pypy3.12, 1.3-pypy3.12, 1-pypy3.12, pypy3.12
+Tags: 1.3.1-pypy3.12-trixie, 1.3-pypy3.12-trixie, 1-pypy3.12-trixie, pypy3.12-trixie, 1.3.1-pypy-trixie, 1.3-pypy-trixie, 1-pypy-trixie, pypy-trixie
+SharedTags: 1.3.1-pypy3.12, 1.3-pypy3.12, 1-pypy3.12, pypy3.12, 1.3.1-pypy, 1.3-pypy, 1-pypy, pypy
 Architectures: amd64, arm64v8, i386
 Directory: latest/pypy3.12-trixie
 
-Tags: 1.3.1-pypy3.12-bookworm, 1.3-pypy3.12-bookworm, 1-pypy3.12-bookworm, pypy3.12-bookworm
+Tags: 1.3.1-pypy3.12-bookworm, 1.3-pypy3.12-bookworm, 1-pypy3.12-bookworm, pypy3.12-bookworm, 1.3.1-pypy-bookworm, 1.3-pypy-bookworm, 1-pypy-bookworm, pypy-bookworm
 Architectures: amd64, arm64v8, i386
 Directory: latest/pypy3.12-bookworm
 
-Tags: 1.3.1-pypy3.12-windowsservercore-ltsc2025, 1.3-pypy3.12-windowsservercore-ltsc2025, 1-pypy3.12-windowsservercore-ltsc2025, pypy3.12-windowsservercore-ltsc2025
-SharedTags: 1.3.1-pypy3.12-windowsservercore, 1.3-pypy3.12-windowsservercore, 1-pypy3.12-windowsservercore, pypy3.12-windowsservercore, 1.3.1-pypy3.12, 1.3-pypy3.12, 1-pypy3.12, pypy3.12
+Tags: 1.3.1-pypy3.12-windowsservercore-ltsc2025, 1.3-pypy3.12-windowsservercore-ltsc2025, 1-pypy3.12-windowsservercore-ltsc2025, pypy3.12-windowsservercore-ltsc2025, 1.3.1-pypy-windowsservercore-ltsc2025, 1.3-pypy-windowsservercore-ltsc2025, 1-pypy-windowsservercore-ltsc2025, pypy-windowsservercore-ltsc2025
+SharedTags: 1.3.1-pypy3.12-windowsservercore, 1.3-pypy3.12-windowsservercore, 1-pypy3.12-windowsservercore, pypy3.12-windowsservercore, 1.3.1-pypy3.12, 1.3-pypy3.12, 1-pypy3.12, pypy3.12, 1.3.1-pypy, 1.3-pypy, 1-pypy, pypy
 Architectures: windows-amd64
 Constraints: windowsservercore-ltsc2025
 Directory: latest/pypy3.12-windowsservercore-ltsc2025
 
-Tags: 1.3.1-pypy3.12-windowsservercore-ltsc2022, 1.3-pypy3.12-windowsservercore-ltsc2022, 1-pypy3.12-windowsservercore-ltsc2022, pypy3.12-windowsservercore-ltsc2022
-SharedTags: 1.3.1-pypy3.12-windowsservercore, 1.3-pypy3.12-windowsservercore, 1-pypy3.12-windowsservercore, pypy3.12-windowsservercore, 1.3.1-pypy3.12, 1.3-pypy3.12, 1-pypy3.12, pypy3.12
+Tags: 1.3.1-pypy3.12-windowsservercore-ltsc2022, 1.3-pypy3.12-windowsservercore-ltsc2022, 1-pypy3.12-windowsservercore-ltsc2022, pypy3.12-windowsservercore-ltsc2022, 1.3.1-pypy-windowsservercore-ltsc2022, 1.3-pypy-windowsservercore-ltsc2022, 1-pypy-windowsservercore-ltsc2022, pypy-windowsservercore-ltsc2022
+SharedTags: 1.3.1-pypy3.12-windowsservercore, 1.3-pypy3.12-windowsservercore, 1-pypy3.12-windowsservercore, pypy3.12-windowsservercore, 1.3.1-pypy3.12, 1.3-pypy3.12, 1-pypy3.12, pypy3.12, 1.3.1-pypy, 1.3-pypy, 1-pypy, pypy
 Architectures: windows-amd64
 Constraints: windowsservercore-ltsc2022
 Directory: latest/pypy3.12-windowsservercore-ltsc2022
-
-Tags: 1.3.1-pypy3.11-trixie, 1.3-pypy3.11-trixie, 1-pypy3.11-trixie, pypy3.11-trixie, 1.3.1-pypy-trixie, 1.3-pypy-trixie, 1-pypy-trixie, pypy-trixie
-SharedTags: 1.3.1-pypy3.11, 1.3-pypy3.11, 1-pypy3.11, pypy3.11, 1.3.1-pypy, 1.3-pypy, 1-pypy, pypy
-Architectures: amd64, arm64v8, i386
-Directory: latest/pypy3.11-trixie
-
-Tags: 1.3.1-pypy3.11-bookworm, 1.3-pypy3.11-bookworm, 1-pypy3.11-bookworm, pypy3.11-bookworm, 1.3.1-pypy-bookworm, 1.3-pypy-bookworm, 1-pypy-bookworm, pypy-bookworm
-Architectures: amd64, arm64v8, i386
-Directory: latest/pypy3.11-bookworm
-
-Tags: 1.3.1-pypy3.11-windowsservercore-ltsc2025, 1.3-pypy3.11-windowsservercore-ltsc2025, 1-pypy3.11-windowsservercore-ltsc2025, pypy3.11-windowsservercore-ltsc2025, 1.3.1-pypy-windowsservercore-ltsc2025, 1.3-pypy-windowsservercore-ltsc2025, 1-pypy-windowsservercore-ltsc2025, pypy-windowsservercore-ltsc2025
-SharedTags: 1.3.1-pypy3.11-windowsservercore, 1.3-pypy3.11-windowsservercore, 1-pypy3.11-windowsservercore, pypy3.11-windowsservercore, 1.3.1-pypy3.11, 1.3-pypy3.11, 1-pypy3.11, pypy3.11, 1.3.1-pypy, 1.3-pypy, 1-pypy, pypy
-Architectures: windows-amd64
-Constraints: windowsservercore-ltsc2025
-Directory: latest/pypy3.11-windowsservercore-ltsc2025
-
-Tags: 1.3.1-pypy3.11-windowsservercore-ltsc2022, 1.3-pypy3.11-windowsservercore-ltsc2022, 1-pypy3.11-windowsservercore-ltsc2022, pypy3.11-windowsservercore-ltsc2022, 1.3.1-pypy-windowsservercore-ltsc2022, 1.3-pypy-windowsservercore-ltsc2022, 1-pypy-windowsservercore-ltsc2022, pypy-windowsservercore-ltsc2022
-SharedTags: 1.3.1-pypy3.11-windowsservercore, 1.3-pypy3.11-windowsservercore, 1-pypy3.11-windowsservercore, pypy3.11-windowsservercore, 1.3.1-pypy3.11, 1.3-pypy3.11, 1-pypy3.11, pypy3.11, 1.3.1-pypy, 1.3-pypy, 1-pypy, pypy
-Architectures: windows-amd64
-Constraints: windowsservercore-ltsc2022
-Directory: latest/pypy3.11-windowsservercore-ltsc2022
