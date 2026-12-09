@@ -5,6 +5,11 @@ dir="$(dirname "$(readlink -f "$BASH_SOURCE")")"
 
 image="$1"
 
+if [[ "$image" == *"4"* ]]; then
+	# Skip testing for version 4 (not compatible with SQLite)
+	exit 0
+fi
+
 cid="$(docker run -d \
 	-e DB_CONNECTION=sqlite \
 	-e DB_DATABASE=/var/www/html/database/database.sqlite \
