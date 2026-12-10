@@ -10,22 +10,42 @@ GitRepo: https://github.com/SonarSource/docker-sonarqube.git
 Architectures: amd64, arm64v8
 Builder: buildkit
 
-Tags: 2026.5.7-developer, 2026.5-developer, developer, 2026.5-lta-developer
+Tags: 2026.6.0-developer, 2026.6-developer, developer
+Directory: commercial-editions/developer
+GitCommit: eedab6de2f93f4ee42ce6a5770e5fe0cc926d466
+GitFetch: refs/heads/release/2026.6
+
+Tags: 2026.6.0-enterprise, 2026.6-enterprise, enterprise
+Directory: commercial-editions/enterprise
+GitCommit: eedab6de2f93f4ee42ce6a5770e5fe0cc926d466
+GitFetch: refs/heads/release/2026.6
+
+Tags: 2026.6.0-datacenter-app, 2026.6-datacenter-app, datacenter-app
+Directory: commercial-editions/datacenter/app
+GitCommit: eedab6de2f93f4ee42ce6a5770e5fe0cc926d466
+GitFetch: refs/heads/release/2026.6
+
+Tags: 2026.6.0-datacenter-search, 2026.6-datacenter-search, datacenter-search
+Directory: commercial-editions/datacenter/search
+GitCommit: eedab6de2f93f4ee42ce6a5770e5fe0cc926d466
+GitFetch: refs/heads/release/2026.6
+
+Tags: 2026.5.7-developer, 2026.5-developer, 2026.5-lta-developer
 Directory: commercial-editions/developer
 GitCommit: 6b03a65a7b41dc496439e90803b0bb6afa54121c
 GitFetch: refs/heads/release/2026.5
 
-Tags: 2026.5.7-enterprise, 2026.5-enterprise, enterprise, 2026.5-lta-enterprise
+Tags: 2026.5.7-enterprise, 2026.5-enterprise, 2026.5-lta-enterprise
 Directory: commercial-editions/enterprise
 GitCommit: 6b03a65a7b41dc496439e90803b0bb6afa54121c
 GitFetch: refs/heads/release/2026.5
 
-Tags: 2026.5.7-datacenter-app, 2026.5-datacenter-app, datacenter-app, 2026.5-lta-datacenter-app
+Tags: 2026.5.7-datacenter-app, 2026.5-datacenter-app, 2026.5-lta-datacenter-app
 Directory: commercial-editions/datacenter/app
 GitCommit: 6b03a65a7b41dc496439e90803b0bb6afa54121c
 GitFetch: refs/heads/release/2026.5
 
-Tags: 2026.5.7-datacenter-search, 2026.5-datacenter-search, datacenter-search, 2026.5-lta-datacenter-search
+Tags: 2026.5.7-datacenter-search, 2026.5-datacenter-search, 2026.5-lta-datacenter-search
 Directory: commercial-editions/datacenter/search
 GitCommit: 6b03a65a7b41dc496439e90803b0bb6afa54121c
 GitFetch: refs/heads/release/2026.5
