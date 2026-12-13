@@ -5,16 +5,16 @@ dir="$(dirname "$(readlink -f "$BASH_SOURCE")")"
 
 image="$1"
 
-if [[ "$image" == *"4"* ]]; then
+if docker image inspect --format '{{ join .Config.Env "\n" }}' "$image" | grep '^MONICA_VERSION=v4\.' > /dev/null; then
 	# Skip testing for version 4 (not compatible with SQLite)
 	exit 0
 fi
 
 cid="$(docker run -d \
 	-e DB_CONNECTION=sqlite \
-	-e DB_DATABASE=/var/www/html/database/database.sqlite \
+	-e DB_DATABASE=/var/www/html/storage/database.sqlite \
 	"$image")"
-trap "docker rm -vf $cid $mysqlCid > /dev/null" EXIT
+trap "docker rm -vf $cid > /dev/null" EXIT
 
 _artisan() {
 	docker exec "$cid" php artisan "$@"

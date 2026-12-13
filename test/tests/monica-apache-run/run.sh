@@ -6,7 +6,7 @@ dir="$(dirname "$(readlink -f "$BASH_SOURCE")")"
 image="$1"
 
 # On version 4*, use MySQL as the database
-if [[ "$image" == *"4"* ]]; then
+if docker image inspect --format '{{ join .Config.Env "\n" }}' "$image" | grep '^MONICA_VERSION=v4\.' > /dev/null; then
 	dbImage='mysql:lts'
 	# ensure the dbImage is ready and available
 	if ! docker image inspect "$dbImage" &> /dev/null; then
@@ -32,10 +32,7 @@ if [[ "$image" == *"4"* ]]; then
 		"$image")"
 	trap "docker rm -vf $cid $mysqlCid > /dev/null" EXIT
 else
-	cid="$(docker run -d \
-		-e DB_CONNECTION=sqlite \
-		-e DB_DATABASE=/var/www/html/database/database.sqlite \
-		"$image")"
+	cid="$(docker run -d "$image")"
 	trap "docker rm -vf $cid > /dev/null" EXIT
 fi
 

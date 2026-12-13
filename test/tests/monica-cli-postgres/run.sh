@@ -5,7 +5,7 @@ dir="$(dirname "$(readlink -f "$BASH_SOURCE")")"
 
 image="$1"
 
-if [[ "$image" == *"4"* ]]; then
+if docker image inspect --format '{{ join .Config.Env "\n" }}' "$image" | grep '^MONICA_VERSION=v4\.' > /dev/null; then
 	# Skip testing for version 4 (not compatible with PostgreSQL)
 	exit 0
 fi
