@@ -6,9 +6,19 @@ Maintainers: Jaron Viëtor <jaron.vietor@ddvtech.com> (@Thulinma),
              Juno Jense <unit-stamp-sled@duck.com> (@junojense)
 GitRepo: https://github.com/DDVTECH/mistserver-docker-builder.git
 GitFetch: refs/heads/main
-GitCommit: 6ad8faed85bf59bc95173fd9832f1867df55a278
+GitCommit: b93d96dc44e298153aa6203b2ed6db24b2d4ead6
 
-Tags: latest, 3.11.1
+Tags: 3.13, 3, 3.13-alpine3.24, 3-alpine3.24, latest
 Architectures: amd64, arm64v8
-Directory: 3.11.1
+Directory: 3.13
+File: Dockerfile.mistserver
+
+Tags: 3.12, 3.12-alpine3.24
+Architectures: amd64, arm64v8
+Directory: 3.12
+File: Dockerfile.mistserver
+
+Tags: 3.11.2, 3.11, 3.11.2-alpine3.24, 3.11-alpine3.24
+Architectures: amd64, arm64v8
+Directory: 3.11
 File: Dockerfile.mistserver
