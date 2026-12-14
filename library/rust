@@ -1,52 +1,48 @@
-# this file is generated via https://github.com/rust-lang/docker-rust/blob/0ad6d349fa1a5d6cc64e3bd9a27e5f6762df9abc/x.py
+# this file is generated via https://github.com/rust-lang/docker-rust/blob/767376be756b6c70b811b0f306ad4bd921cce2fd/x.py
 
 Maintainers: Steven Fackler <sfackler@gmail.com> (@sfackler),
              Scott Schafer <schaferjscott@gmail.com> (@Muscraft),
              Jakub Beránek <berykubik@gmail.com> (@kobzol)
 GitRepo: https://github.com/rust-lang/docker-rust.git
+GitFetch: refs/heads/main
 
-Tags: 1-bullseye, 1.91-bullseye, 1.91.1-bullseye, bullseye
-Architectures: amd64, arm32v7, arm64v8, i386
-GitCommit: 0ad6d349fa1a5d6cc64e3bd9a27e5f6762df9abc
-Directory: stable/bullseye
+Tags: 1-bookworm, 1.100-bookworm, 1.100.1-bookworm, bookworm
+Architectures: amd64, arm32v7, arm64v8, i386, ppc64le
+GitCommit: 767376be756b6c70b811b0f306ad4bd921cce2fd
+Directory: stable/debian/12
 
-Tags: 1-slim-bullseye, 1.91-slim-bullseye, 1.91.1-slim-bullseye, slim-bullseye
-Architectures: amd64, arm32v7, arm64v8, i386
-GitCommit: 0ad6d349fa1a5d6cc64e3bd9a27e5f6762df9abc
-Directory: stable/bullseye/slim
+Tags: 1-slim-bookworm, 1.100-slim-bookworm, 1.100.1-slim-bookworm, slim-bookworm
+Architectures: amd64, arm32v7, arm64v8, i386, ppc64le
+GitCommit: 767376be756b6c70b811b0f306ad4bd921cce2fd
+Directory: stable/debian/12/slim
 
-Tags: 1-bookworm, 1.91-bookworm, 1.91.1-bookworm, bookworm
-Architectures: amd64, arm32v7, arm64v8, i386, ppc64le, s390x
-GitCommit: 0ad6d349fa1a5d6cc64e3bd9a27e5f6762df9abc
-Directory: stable/bookworm
-
-Tags: 1-slim-bookworm, 1.91-slim-bookworm, 1.91.1-slim-bookworm, slim-bookworm
-Architectures: amd64, arm32v7, arm64v8, i386, ppc64le, s390x
-GitCommit: 0ad6d349fa1a5d6cc64e3bd9a27e5f6762df9abc
-Directory: stable/bookworm/slim
-
-Tags: 1-trixie, 1.91-trixie, 1.91.1-trixie, trixie, 1, 1.91, 1.91.1, latest
+Tags: 1-trixie, 1.100-trixie, 1.100.1-trixie, trixie, 1, 1.100, 1.100.1, latest
 Architectures: amd64, arm32v7, arm64v8, i386, ppc64le, s390x, riscv64
-GitCommit: 0ad6d349fa1a5d6cc64e3bd9a27e5f6762df9abc
-Directory: stable/trixie
+GitCommit: 767376be756b6c70b811b0f306ad4bd921cce2fd
+Directory: stable/debian/13
 
-Tags: 1-slim-trixie, 1.91-slim-trixie, 1.91.1-slim-trixie, slim-trixie, 1-slim, 1.91-slim, 1.91.1-slim, slim
+Tags: 1-slim-trixie, 1.100-slim-trixie, 1.100.1-slim-trixie, slim-trixie, 1-slim, 1.100-slim, 1.100.1-slim, slim
 Architectures: amd64, arm32v7, arm64v8, i386, ppc64le, s390x, riscv64
-GitCommit: 0ad6d349fa1a5d6cc64e3bd9a27e5f6762df9abc
-Directory: stable/trixie/slim
+GitCommit: 767376be756b6c70b811b0f306ad4bd921cce2fd
+Directory: stable/debian/13/slim
 
-Tags: 1-alpine3.20, 1.91-alpine3.20, 1.91.1-alpine3.20, alpine3.20
-Architectures: amd64, arm64v8, ppc64le
-GitCommit: 0ad6d349fa1a5d6cc64e3bd9a27e5f6762df9abc
-Directory: stable/alpine3.20
+Tags: 1-alpine3.22, 1.100-alpine3.22, 1.100.1-alpine3.22, alpine3.22
+Architectures: amd64, arm64v8, ppc64le, riscv64
+GitCommit: 9c357dd04f8bed6628af41a487303e94f323d34b
+Directory: stable/alpine/3.22
 
-Tags: 1-alpine3.21, 1.91-alpine3.21, 1.91.1-alpine3.21, alpine3.21
-Architectures: amd64, arm64v8, ppc64le
-GitCommit: 0ad6d349fa1a5d6cc64e3bd9a27e5f6762df9abc
-Directory: stable/alpine3.21
+Tags: 1-alpine3.23, 1.100-alpine3.23, 1.100.1-alpine3.23, alpine3.23
+Architectures: amd64, arm64v8, ppc64le, riscv64
+GitCommit: 9c357dd04f8bed6628af41a487303e94f323d34b
+Directory: stable/alpine/3.23
 
-Tags: 1-alpine3.22, 1.91-alpine3.22, 1.91.1-alpine3.22, alpine3.22, 1-alpine, 1.91-alpine, 1.91.1-alpine, alpine
-Architectures: amd64, arm64v8, ppc64le
-GitCommit: 0ad6d349fa1a5d6cc64e3bd9a27e5f6762df9abc
-Directory: stable/alpine3.22
+Tags: 1-alpine3.24, 1.100-alpine3.24, 1.100.1-alpine3.24, alpine3.24
+Architectures: amd64, arm64v8, ppc64le, riscv64
+GitCommit: 9c357dd04f8bed6628af41a487303e94f323d34b
+Directory: stable/alpine/3.24
+
+Tags: 1-alpine3.25, 1.100-alpine3.25, 1.100.1-alpine3.25, alpine3.25, 1-alpine, 1.100-alpine, 1.100.1-alpine, alpine
+Architectures: amd64, arm64v8, ppc64le, riscv64
+GitCommit: 9c357dd04f8bed6628af41a487303e94f323d34b
+Directory: stable/alpine/3.25
 

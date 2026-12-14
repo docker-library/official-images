@@ -20,6 +20,7 @@ testAlias+=(
 	[eclipse-temurin]='openjdk'
 	[sapmachine]='openjdk'
 	[ibm-semeru-runtimes]='openjdk'
+	[azul-zulu]='openjdk'
 
 	[jruby]='ruby'
 	[pypy]='python'
@@ -285,6 +286,8 @@ globalExcludeTests+=(
 	[nats-streaming_utc]=1
 	[nats_no-hard-coded-passwords]=1
 	[nats_utc]=1
+	[telegraf:scratch_no-hard-coded-passwords]=1
+	[telegraf:scratch_utc]=1
 	[traefik_no-hard-coded-passwords]=1
 	[traefik_utc]=1
 

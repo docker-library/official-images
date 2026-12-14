@@ -6,129 +6,129 @@ Maintainers: Tianon Gravi <admwiggin@gmail.com> (@tianon),
 GitRepo: https://github.com/docker-library/golang.git
 Builder: buildkit
 
-Tags: 1.25.5-trixie, 1.25-trixie, 1-trixie, trixie
-SharedTags: 1.25.5, 1.25, 1, latest
+Tags: 1.27.5-trixie, 1.27-trixie, 1-trixie, trixie
+SharedTags: 1.27.5, 1.27, 1, latest
 Architectures: amd64, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 5ac8de688220e63940b9df4c27614898aae9e3fc
-Directory: 1.25/trixie
+GitCommit: 6a281cfd65917e30ce60ab1398cf98e1e661c124
+Directory: 1.27/trixie
 
-Tags: 1.25.5-bookworm, 1.25-bookworm, 1-bookworm, bookworm
-Architectures: amd64, arm32v7, arm64v8, i386, mips64le, ppc64le, s390x
-GitCommit: 5ac8de688220e63940b9df4c27614898aae9e3fc
-Directory: 1.25/bookworm
+Tags: 1.27.5-bookworm, 1.27-bookworm, 1-bookworm, bookworm
+Architectures: amd64, arm32v7, arm64v8, i386, ppc64le
+GitCommit: 6a281cfd65917e30ce60ab1398cf98e1e661c124
+Directory: 1.27/bookworm
 
-Tags: 1.25.5-alpine3.22, 1.25-alpine3.22, 1-alpine3.22, alpine3.22, 1.25.5-alpine, 1.25-alpine, 1-alpine, alpine
+Tags: 1.27.5-alpine3.25, 1.27-alpine3.25, 1-alpine3.25, alpine3.25, 1.27.5-alpine, 1.27-alpine, 1-alpine, alpine
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 5ac8de688220e63940b9df4c27614898aae9e3fc
-Directory: 1.25/alpine3.22
+GitCommit: 6a281cfd65917e30ce60ab1398cf98e1e661c124
+Directory: 1.27/alpine3.25
 
-Tags: 1.25.5-alpine3.21, 1.25-alpine3.21, 1-alpine3.21, alpine3.21
+Tags: 1.27.5-alpine3.24, 1.27-alpine3.24, 1-alpine3.24, alpine3.24
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 5ac8de688220e63940b9df4c27614898aae9e3fc
-Directory: 1.25/alpine3.21
+GitCommit: 6a281cfd65917e30ce60ab1398cf98e1e661c124
+Directory: 1.27/alpine3.24
 
-Tags: 1.25.5-windowsservercore-ltsc2025, 1.25-windowsservercore-ltsc2025, 1-windowsservercore-ltsc2025, windowsservercore-ltsc2025
-SharedTags: 1.25.5-windowsservercore, 1.25-windowsservercore, 1-windowsservercore, windowsservercore, 1.25.5, 1.25, 1, latest
+Tags: 1.27.5-windowsservercore-ltsc2025, 1.27-windowsservercore-ltsc2025, 1-windowsservercore-ltsc2025, windowsservercore-ltsc2025
+SharedTags: 1.27.5-windowsservercore, 1.27-windowsservercore, 1-windowsservercore, windowsservercore, 1.27.5, 1.27, 1, latest
 Architectures: windows-amd64
-GitCommit: 5ac8de688220e63940b9df4c27614898aae9e3fc
-Directory: 1.25/windows/windowsservercore-ltsc2025
+GitCommit: 6a281cfd65917e30ce60ab1398cf98e1e661c124
+Directory: 1.27/windows/windowsservercore-ltsc2025
 Builder: classic
 Constraints: windowsservercore-ltsc2025
 
-Tags: 1.25.5-windowsservercore-ltsc2022, 1.25-windowsservercore-ltsc2022, 1-windowsservercore-ltsc2022, windowsservercore-ltsc2022
-SharedTags: 1.25.5-windowsservercore, 1.25-windowsservercore, 1-windowsservercore, windowsservercore, 1.25.5, 1.25, 1, latest
+Tags: 1.27.5-windowsservercore-ltsc2022, 1.27-windowsservercore-ltsc2022, 1-windowsservercore-ltsc2022, windowsservercore-ltsc2022
+SharedTags: 1.27.5-windowsservercore, 1.27-windowsservercore, 1-windowsservercore, windowsservercore, 1.27.5, 1.27, 1, latest
 Architectures: windows-amd64
-GitCommit: 5ac8de688220e63940b9df4c27614898aae9e3fc
-Directory: 1.25/windows/windowsservercore-ltsc2022
+GitCommit: 6a281cfd65917e30ce60ab1398cf98e1e661c124
+Directory: 1.27/windows/windowsservercore-ltsc2022
 Builder: classic
 Constraints: windowsservercore-ltsc2022
 
-Tags: 1.25.5-nanoserver-ltsc2025, 1.25-nanoserver-ltsc2025, 1-nanoserver-ltsc2025, nanoserver-ltsc2025
-SharedTags: 1.25.5-nanoserver, 1.25-nanoserver, 1-nanoserver, nanoserver
+Tags: 1.27.5-nanoserver-ltsc2025, 1.27-nanoserver-ltsc2025, 1-nanoserver-ltsc2025, nanoserver-ltsc2025
+SharedTags: 1.27.5-nanoserver, 1.27-nanoserver, 1-nanoserver, nanoserver
 Architectures: windows-amd64
-GitCommit: 5ac8de688220e63940b9df4c27614898aae9e3fc
-Directory: 1.25/windows/nanoserver-ltsc2025
+GitCommit: 6a281cfd65917e30ce60ab1398cf98e1e661c124
+Directory: 1.27/windows/nanoserver-ltsc2025
 Builder: classic
 Constraints: nanoserver-ltsc2025, windowsservercore-ltsc2025
 
-Tags: 1.25.5-nanoserver-ltsc2022, 1.25-nanoserver-ltsc2022, 1-nanoserver-ltsc2022, nanoserver-ltsc2022
-SharedTags: 1.25.5-nanoserver, 1.25-nanoserver, 1-nanoserver, nanoserver
+Tags: 1.27.5-nanoserver-ltsc2022, 1.27-nanoserver-ltsc2022, 1-nanoserver-ltsc2022, nanoserver-ltsc2022
+SharedTags: 1.27.5-nanoserver, 1.27-nanoserver, 1-nanoserver, nanoserver
 Architectures: windows-amd64
-GitCommit: 5ac8de688220e63940b9df4c27614898aae9e3fc
-Directory: 1.25/windows/nanoserver-ltsc2022
+GitCommit: 6a281cfd65917e30ce60ab1398cf98e1e661c124
+Directory: 1.27/windows/nanoserver-ltsc2022
 Builder: classic
 Constraints: nanoserver-ltsc2022, windowsservercore-ltsc2022
 
-Tags: 1.24.11-trixie, 1.24-trixie
-SharedTags: 1.24.11, 1.24
+Tags: 1.26.12-trixie, 1.26-trixie
+SharedTags: 1.26.12, 1.26
 Architectures: amd64, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 40780952e94f21871629116080cf50fac6c991f6
-Directory: 1.24/trixie
+GitCommit: 48a094b4d0fdcaec4e1333870d450c60f09773bb
+Directory: 1.26/trixie
 
-Tags: 1.24.11-bookworm, 1.24-bookworm
-Architectures: amd64, arm32v7, arm64v8, i386, mips64le, ppc64le, s390x
-GitCommit: 40780952e94f21871629116080cf50fac6c991f6
-Directory: 1.24/bookworm
+Tags: 1.26.12-bookworm, 1.26-bookworm
+Architectures: amd64, arm32v7, arm64v8, i386, ppc64le
+GitCommit: 48a094b4d0fdcaec4e1333870d450c60f09773bb
+Directory: 1.26/bookworm
 
-Tags: 1.24.11-alpine3.22, 1.24-alpine3.22, 1.24.11-alpine, 1.24-alpine
+Tags: 1.26.12-alpine3.25, 1.26-alpine3.25, 1.26.12-alpine, 1.26-alpine
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 40780952e94f21871629116080cf50fac6c991f6
-Directory: 1.24/alpine3.22
+GitCommit: 48a094b4d0fdcaec4e1333870d450c60f09773bb
+Directory: 1.26/alpine3.25
 
-Tags: 1.24.11-alpine3.21, 1.24-alpine3.21
+Tags: 1.26.12-alpine3.24, 1.26-alpine3.24
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 40780952e94f21871629116080cf50fac6c991f6
-Directory: 1.24/alpine3.21
+GitCommit: 48a094b4d0fdcaec4e1333870d450c60f09773bb
+Directory: 1.26/alpine3.24
 
-Tags: 1.24.11-windowsservercore-ltsc2025, 1.24-windowsservercore-ltsc2025
-SharedTags: 1.24.11-windowsservercore, 1.24-windowsservercore, 1.24.11, 1.24
+Tags: 1.26.12-windowsservercore-ltsc2025, 1.26-windowsservercore-ltsc2025
+SharedTags: 1.26.12-windowsservercore, 1.26-windowsservercore, 1.26.12, 1.26
 Architectures: windows-amd64
-GitCommit: 40780952e94f21871629116080cf50fac6c991f6
-Directory: 1.24/windows/windowsservercore-ltsc2025
+GitCommit: 48a094b4d0fdcaec4e1333870d450c60f09773bb
+Directory: 1.26/windows/windowsservercore-ltsc2025
 Builder: classic
 Constraints: windowsservercore-ltsc2025
 
-Tags: 1.24.11-windowsservercore-ltsc2022, 1.24-windowsservercore-ltsc2022
-SharedTags: 1.24.11-windowsservercore, 1.24-windowsservercore, 1.24.11, 1.24
+Tags: 1.26.12-windowsservercore-ltsc2022, 1.26-windowsservercore-ltsc2022
+SharedTags: 1.26.12-windowsservercore, 1.26-windowsservercore, 1.26.12, 1.26
 Architectures: windows-amd64
-GitCommit: 40780952e94f21871629116080cf50fac6c991f6
-Directory: 1.24/windows/windowsservercore-ltsc2022
+GitCommit: 48a094b4d0fdcaec4e1333870d450c60f09773bb
+Directory: 1.26/windows/windowsservercore-ltsc2022
 Builder: classic
 Constraints: windowsservercore-ltsc2022
 
-Tags: 1.24.11-nanoserver-ltsc2025, 1.24-nanoserver-ltsc2025
-SharedTags: 1.24.11-nanoserver, 1.24-nanoserver
+Tags: 1.26.12-nanoserver-ltsc2025, 1.26-nanoserver-ltsc2025
+SharedTags: 1.26.12-nanoserver, 1.26-nanoserver
 Architectures: windows-amd64
-GitCommit: 40780952e94f21871629116080cf50fac6c991f6
-Directory: 1.24/windows/nanoserver-ltsc2025
+GitCommit: 48a094b4d0fdcaec4e1333870d450c60f09773bb
+Directory: 1.26/windows/nanoserver-ltsc2025
 Builder: classic
 Constraints: nanoserver-ltsc2025, windowsservercore-ltsc2025
 
-Tags: 1.24.11-nanoserver-ltsc2022, 1.24-nanoserver-ltsc2022
-SharedTags: 1.24.11-nanoserver, 1.24-nanoserver
+Tags: 1.26.12-nanoserver-ltsc2022, 1.26-nanoserver-ltsc2022
+SharedTags: 1.26.12-nanoserver, 1.26-nanoserver
 Architectures: windows-amd64
-GitCommit: 40780952e94f21871629116080cf50fac6c991f6
-Directory: 1.24/windows/nanoserver-ltsc2022
+GitCommit: 48a094b4d0fdcaec4e1333870d450c60f09773bb
+Directory: 1.26/windows/nanoserver-ltsc2022
 Builder: classic
 Constraints: nanoserver-ltsc2022, windowsservercore-ltsc2022
 
-Tags: tip-20251128-trixie, tip-trixie
-SharedTags: tip-20251128, tip
+Tags: tip-20261206-trixie, tip-trixie
+SharedTags: tip-20261206, tip
 Architectures: amd64, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 64b63f4b6b2272ba8d058e17f28272af6bd4bb20
+GitCommit: 52f3fcb39f98af7e1689b0b034d350f3d10a2030
 Directory: tip/trixie
 
-Tags: tip-20251128-bookworm, tip-bookworm
-Architectures: amd64, arm32v7, arm64v8, i386, mips64le, ppc64le, s390x
-GitCommit: 64b63f4b6b2272ba8d058e17f28272af6bd4bb20
+Tags: tip-20261206-bookworm, tip-bookworm
+Architectures: amd64, arm32v7, arm64v8, i386, ppc64le
+GitCommit: 52f3fcb39f98af7e1689b0b034d350f3d10a2030
 Directory: tip/bookworm
 
-Tags: tip-20251128-alpine3.22, tip-alpine3.22, tip-20251128-alpine, tip-alpine
+Tags: tip-20261206-alpine3.25, tip-alpine3.25, tip-20261206-alpine, tip-alpine
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 64b63f4b6b2272ba8d058e17f28272af6bd4bb20
-Directory: tip/alpine3.22
+GitCommit: 52f3fcb39f98af7e1689b0b034d350f3d10a2030
+Directory: tip/alpine3.25
 
-Tags: tip-20251128-alpine3.21, tip-alpine3.21
+Tags: tip-20261206-alpine3.24, tip-alpine3.24
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 64b63f4b6b2272ba8d058e17f28272af6bd4bb20
-Directory: tip/alpine3.21
+GitCommit: 52f3fcb39f98af7e1689b0b034d350f3d10a2030
+Directory: tip/alpine3.24

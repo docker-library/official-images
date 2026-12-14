@@ -36,10 +36,8 @@ stdlib = [
 	'mkmf',
 	'monitor',
 	'mutex_m',
-	'net/ftp',
 	'net/http',
 	'net/imap',
-	'net/pop',
 	'net/smtp',
 	'net/telnet',
 	'nkf',
@@ -184,6 +182,15 @@ stdlib.each do |lib|
 		STDERR.puts e.backtrace.join("\n")
 		STDERR.puts "\n"
 	end
+end
+
+# https://github.com/docker-library/ruby/issues/534
+# if Ruby is built without libcrypt, "String#crypt" silently falls back to a DES-only implementation (which does not understand "$6$" / SHA-512)
+expected = '$6$saltsalt$TVLlQcbpFVof5W3Yz4DTP6gRstiNuHwwTt6GLc1E5n0U0aDehy0S5knV8wiOQSpT0Y77vwPZN.Pq.H91p5hVO1'
+actual = 'secret'.crypt('$6$saltsalt$')
+if actual != expected
+	result = 'failure'
+	STDERR.puts "\n\nString#crypt failed: expected #{expected.inspect}, got #{actual.inspect}\n\n"
 end
 
 exit(1) unless result == 'ok'

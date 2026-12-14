@@ -1,4 +1,4 @@
-# this file is generated via https://github.com/MariaDB/mariadb-docker/blob/3ca7af6aaaf6284d8e7c238bf114894cbfef37d0/generate-stackbrew-library.sh
+# this file is generated via https://github.com/MariaDB/mariadb-docker/blob/3182a957158bd1800c2ec3202c8c7cdb4eb6c3f9/generate-stackbrew-library.sh
 
 Maintainers: Daniel Black <daniel@mariadb.org> (@grooverdan),
              Daniel Bartholomew <dbart@mariadb.com> (@dbart),
@@ -6,62 +6,67 @@ Maintainers: Daniel Black <daniel@mariadb.org> (@grooverdan),
 GitRepo: https://github.com/MariaDB/mariadb-docker.git
 Builder: buildkit
 
-Tags: 12.2.1-ubi10-rc, 12.2-ubi10-rc, 12.2.1-ubi-rc, 12.2-ubi-rc
+Tags: 13.2.1-ubi10-rc, 13.2-ubi10-rc, 13.2.1-ubi-rc, 13.2-ubi-rc
 Architectures: amd64, arm64v8, s390x, ppc64le
-GitCommit: 430ef0c93be28f7beca08980d3454b311988d42b
-Directory: 12.2-ubi
+GitCommit: 611d3f9542fb72c990ade3d07117053a021f6f34
+Directory: 13.2-ubi
 
-Tags: 12.2.1-noble-rc, 12.2-noble-rc, 12.2.1-rc, 12.2-rc
+Tags: 13.2.1-resolute-rc, 13.2-resolute-rc, 13.2.1-rc, 13.2-rc
 Architectures: amd64, arm64v8, ppc64le, s390x
-GitCommit: 430ef0c93be28f7beca08980d3454b311988d42b
-Directory: 12.2
+GitCommit: 611d3f9542fb72c990ade3d07117053a021f6f34
+Directory: 13.2
 
-Tags: 12.1.2-ubi10, 12.1-ubi10, 12-ubi10, 12.1.2-ubi, 12.1-ubi, 12-ubi
+Tags: 13.1.2-ubi10, 13.1-ubi10, 13-ubi10, 13.1.2-ubi, 13.1-ubi, 13-ubi
 Architectures: amd64, arm64v8, s390x, ppc64le
-GitCommit: a709b5a5bbe6580a3d2c97a8a841a2eac7f9c886
-Directory: 12.1-ubi
+GitCommit: 611d3f9542fb72c990ade3d07117053a021f6f34
+Directory: 13.1-ubi
 
-Tags: 12.1.2-noble, 12.1-noble, 12-noble, noble, 12.1.2, 12.1, 12, latest
+Tags: 13.1.2-resolute, 13.1-resolute, 13-resolute, resolute, 13.1.2, 13.1, 13, latest
 Architectures: amd64, arm64v8, ppc64le, s390x
-GitCommit: a709b5a5bbe6580a3d2c97a8a841a2eac7f9c886
-Directory: 12.1
+GitCommit: 611d3f9542fb72c990ade3d07117053a021f6f34
+Directory: 13.1
 
-Tags: 11.8.5-ubi9, 11.8-ubi9, 11-ubi9, lts-ubi9, 11.8.5-ubi, 11.8-ubi, 11-ubi, lts-ubi
+Tags: 12.3.4-ubi10, 12.3-ubi10, 12-ubi10, lts-ubi10, 12.3.4-ubi, 12.3-ubi, 12-ubi, lts-ubi
 Architectures: amd64, arm64v8, s390x, ppc64le
-GitCommit: e95d4eddd8f5b3644a7c163e1363ff2bbd07d3e6
+GitCommit: 611d3f9542fb72c990ade3d07117053a021f6f34
+Directory: 12.3-ubi
+
+Tags: 12.3.4-noble, 12.3-noble, 12-noble, lts-noble, 12.3.4, 12.3, 12, lts
+Architectures: amd64, arm64v8, ppc64le, s390x
+GitCommit: 611d3f9542fb72c990ade3d07117053a021f6f34
+Directory: 12.3
+
+Tags: 11.8.10-ubi9, 11.8-ubi9, 11-ubi9, 11.8.10-ubi, 11.8-ubi, 11-ubi
+Architectures: amd64, arm64v8, s390x, ppc64le
+GitCommit: 611d3f9542fb72c990ade3d07117053a021f6f34
 Directory: 11.8-ubi
 
-Tags: 11.8.5-noble, 11.8-noble, 11-noble, lts-noble, 11.8.5, 11.8, 11, lts
+Tags: 11.8.10-noble, 11.8-noble, 11-noble, 11.8.10, 11.8, 11
 Architectures: amd64, arm64v8, ppc64le, s390x
-GitCommit: e95d4eddd8f5b3644a7c163e1363ff2bbd07d3e6
+GitCommit: 611d3f9542fb72c990ade3d07117053a021f6f34
 Directory: 11.8
 
-Tags: 11.4.9-ubi9, 11.4-ubi9, 11.4.9-ubi, 11.4-ubi
+Tags: 11.4.14-ubi9, 11.4-ubi9, 11.4.14-ubi, 11.4-ubi
 Architectures: amd64, arm64v8, s390x, ppc64le
-GitCommit: 5ad00a82b5bb2705825c7afb670f6547b1bed316
+GitCommit: 611d3f9542fb72c990ade3d07117053a021f6f34
 Directory: 11.4-ubi
 
-Tags: 11.4.9-noble, 11.4-noble, 11.4.9, 11.4
+Tags: 11.4.14-noble, 11.4-noble, 11.4.14, 11.4
 Architectures: amd64, arm64v8, ppc64le, s390x
-GitCommit: 5ad00a82b5bb2705825c7afb670f6547b1bed316
+GitCommit: 611d3f9542fb72c990ade3d07117053a021f6f34
 Directory: 11.4
 
-Tags: 10.11.15-ubi9, 10.11-ubi9, 10-ubi9, 10.11.15-ubi, 10.11-ubi, 10-ubi
+Tags: 10.11.20-ubi9, 10.11-ubi9, 10-ubi9, 10.11.20-ubi, 10.11-ubi, 10-ubi
 Architectures: amd64, arm64v8, s390x, ppc64le
-GitCommit: 5ad00a82b5bb2705825c7afb670f6547b1bed316
+GitCommit: 611d3f9542fb72c990ade3d07117053a021f6f34
 Directory: 10.11-ubi
 
-Tags: 10.11.15-jammy, 10.11-jammy, 10-jammy, 10.11.15, 10.11, 10
+Tags: 10.11.20-noble, 10.11-noble
 Architectures: amd64, arm64v8, ppc64le, s390x
-GitCommit: 5ad00a82b5bb2705825c7afb670f6547b1bed316
+GitCommit: 4f0372371b26cc2ffebf86b4c082806122b19329
+Directory: 10.11-noble
+
+Tags: 10.11.20-jammy, 10.11-jammy, 10-jammy, 10.11.20, 10.11, 10
+Architectures: amd64, arm64v8, ppc64le, s390x
+GitCommit: 611d3f9542fb72c990ade3d07117053a021f6f34
 Directory: 10.11
-
-Tags: 10.6.24-ubi9, 10.6-ubi9, 10.6.24-ubi, 10.6-ubi
-Architectures: amd64, arm64v8, s390x, ppc64le
-GitCommit: 5ad00a82b5bb2705825c7afb670f6547b1bed316
-Directory: 10.6-ubi
-
-Tags: 10.6.24-jammy, 10.6-jammy, 10.6.24, 10.6
-Architectures: amd64, arm64v8, ppc64le, s390x
-GitCommit: 5ad00a82b5bb2705825c7afb670f6547b1bed316
-Directory: 10.6

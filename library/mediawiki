@@ -1,40 +1,52 @@
 Maintainers: Kunal Mehta <legoktm@debian.org> (@legoktm),
              addshore <addshorewiki@gmail.com> (@addshore),
-             Christian Heusel <christian@heusel.eu> (@christian-heusel)
+             Christian Heusel <christian@heusel.eu> (@christian-heusel),
+             Sam Reed <reedy@wikimedia.org> (@reedy)
 GitRepo: https://github.com/wikimedia/mediawiki-docker.git
 GitFetch: refs/heads/main
-GitCommit: 22e0f2939d36bfc61d1572e4e1a2afd66d84e6f5
+GitCommit: b686ae4ddabb3d6f517f8b81a90818f8ae2ce18b
 Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, ppc64le
 
-# current stable version
-Tags: 1.44.2, 1.44, latest, stable
-Directory: 1.44/apache
+# lts version; supported until end of November 2029
+Tags: 1.47.0, 1.47, lts, latest, stable
+Directory: 1.47/apache
 
-Tags: 1.44.2-fpm, 1.44-fpm, stable-fpm
-Directory: 1.44/fpm
+Tags: 1.47.0-fpm, 1.47-fpm, lts-fpm, stable-fpm
+Directory: 1.47/fpm
 
-Tags: 1.44.2-fpm-alpine, 1.44-fpm-alpine, stable-fpm-alpine
+Tags: 1.47.0-fpm-alpine, 1.47-fpm-alpine, lts-fpm-alpine, stable-fpm-alpine
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le
-Directory: 1.44/fpm-alpine
+Directory: 1.47/fpm-alpine
 
-# current lts version
-Tags: 1.43.5, 1.43, lts
+# legacy stable version; supported until end of July 2027
+Tags: 1.46.4, 1.46
+Directory: 1.46/apache
+
+Tags: 1.46.4-fpm, 1.46-fpm
+Directory: 1.46/fpm
+
+Tags: 1.46.4-fpm-alpine, 1.46-fpm-alpine
+Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le
+Directory: 1.46/fpm-alpine
+
+# legacy stable version; supported until end of December 2026
+Tags: 1.45.8, 1.45
+Directory: 1.45/apache
+
+Tags: 1.45.8-fpm, 1.45-fpm
+Directory: 1.45/fpm
+
+Tags: 1.45.8-fpm-alpine, 1.45-fpm-alpine
+Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le
+Directory: 1.45/fpm-alpine
+
+# legacy lts version; supported until end of December 2027
+Tags: 1.43.13, 1.43
 Directory: 1.43/apache
 
-Tags: 1.43.5-fpm, 1.43-fpm, lts-fpm
+Tags: 1.43.13-fpm, 1.43-fpm
 Directory: 1.43/fpm
 
-Tags: 1.43.5-fpm-alpine, 1.43-fpm-alpine, lts-fpm-alpine
+Tags: 1.43.13-fpm-alpine, 1.43-fpm-alpine
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le
 Directory: 1.43/fpm-alpine
-
-# current legacy lts version
-Tags: 1.39.15, 1.39
-Directory: 1.39/apache
-
-Tags: 1.39.15-fpm, 1.39-fpm
-Directory: 1.39/fpm
-
-Tags: 1.39.15-fpm-alpine, 1.39-fpm-alpine
-Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le
-Directory: 1.39/fpm-alpine

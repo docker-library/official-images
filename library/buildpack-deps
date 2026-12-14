@@ -1,38 +1,23 @@
-# this file is generated via https://github.com/docker-library/buildpack-deps/blob/a1e0227454ebf3b856cdf50e4bef4c6fc3bf2ffd/generate-stackbrew-library.sh
+# this file is generated via https://github.com/docker-library/buildpack-deps/blob/abbc41715d6f92a6e5137a6a09b59400a6333606/generate-stackbrew-library.sh
 
 Maintainers: Tianon Gravi <admwiggin@gmail.com> (@tianon),
              Joseph Ferguson <yosifkit@gmail.com> (@yosifkit)
 GitRepo: https://github.com/docker-library/buildpack-deps.git
 
 Tags: bookworm-curl, oldstable-curl
-Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, mips64le, ppc64le, s390x
+Architectures: amd64, arm32v7, arm64v8, i386, ppc64le
 GitCommit: 3e18c3af1f5dce6a48abf036857f9097b6bd79cc
 Directory: debian/bookworm/curl
 
 Tags: bookworm-scm, oldstable-scm
-Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, mips64le, ppc64le, s390x
+Architectures: amd64, arm32v7, arm64v8, i386, ppc64le
 GitCommit: d0ecd4b7313e9bc6b00d9a4fe62ad5787bc197ae
 Directory: debian/bookworm/scm
 
 Tags: bookworm, oldstable
-Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, mips64le, ppc64le, s390x
-GitCommit: d0ecd4b7313e9bc6b00d9a4fe62ad5787bc197ae
+Architectures: amd64, arm32v7, arm64v8, i386, ppc64le
+GitCommit: 5b1345eb26cb329b18b37ccd860f567f6eb9fa54
 Directory: debian/bookworm
-
-Tags: bullseye-curl, oldoldstable-curl
-Architectures: amd64, arm32v7, arm64v8, i386
-GitCommit: 93d6db0797f91ab674535553b7e0e762941a02d0
-Directory: debian/bullseye/curl
-
-Tags: bullseye-scm, oldoldstable-scm
-Architectures: amd64, arm32v7, arm64v8, i386
-GitCommit: d0ecd4b7313e9bc6b00d9a4fe62ad5787bc197ae
-Directory: debian/bullseye/scm
-
-Tags: bullseye, oldoldstable
-Architectures: amd64, arm32v7, arm64v8, i386
-GitCommit: d0ecd4b7313e9bc6b00d9a4fe62ad5787bc197ae
-Directory: debian/bullseye
 
 Tags: forky-curl, testing-curl
 Architectures: amd64, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
@@ -46,7 +31,7 @@ Directory: debian/forky/scm
 
 Tags: forky, testing
 Architectures: amd64, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 6fbd1fd6aa17031b10f11a97c31b9da1ac09db76
+GitCommit: 5b1345eb26cb329b18b37ccd860f567f6eb9fa54
 Directory: debian/forky
 
 Tags: sid-curl, unstable-curl
@@ -61,7 +46,7 @@ Directory: debian/sid/scm
 
 Tags: sid, unstable
 Architectures: amd64, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 2b3a8b7d1f8875865034be3bab98ddd737e37d5e
+GitCommit: 5b1345eb26cb329b18b37ccd860f567f6eb9fa54
 Directory: debian/sid
 
 Tags: trixie-curl, stable-curl, curl
@@ -76,7 +61,7 @@ Directory: debian/trixie/scm
 
 Tags: trixie, stable, latest
 Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 1f4fe499c668d9a2e1578aa8db4f0b2d14482cf5
+GitCommit: 5b1345eb26cb329b18b37ccd860f567f6eb9fa54
 Directory: debian/trixie
 
 Tags: jammy-curl, 22.04-curl
@@ -91,7 +76,7 @@ Directory: ubuntu/jammy/scm
 
 Tags: jammy, 22.04
 Architectures: amd64, arm32v7, arm64v8, ppc64le, riscv64, s390x
-GitCommit: d0ecd4b7313e9bc6b00d9a4fe62ad5787bc197ae
+GitCommit: 5b1345eb26cb329b18b37ccd860f567f6eb9fa54
 Directory: ubuntu/jammy
 
 Tags: noble-curl, 24.04-curl
@@ -106,38 +91,8 @@ Directory: ubuntu/noble/scm
 
 Tags: noble, 24.04
 Architectures: amd64, arm32v7, arm64v8, ppc64le, riscv64, s390x
-GitCommit: 60dc5f9555c521de086b2f5770514faf69ee2cc4
+GitCommit: 5b1345eb26cb329b18b37ccd860f567f6eb9fa54
 Directory: ubuntu/noble
-
-Tags: plucky-curl, 25.04-curl
-Architectures: amd64, arm32v7, arm64v8, ppc64le, riscv64, s390x
-GitCommit: ab3ae04e943ecb240a9691dfa1de219b4a3e32a0
-Directory: ubuntu/plucky/curl
-
-Tags: plucky-scm, 25.04-scm
-Architectures: amd64, arm32v7, arm64v8, ppc64le, riscv64, s390x
-GitCommit: ab3ae04e943ecb240a9691dfa1de219b4a3e32a0
-Directory: ubuntu/plucky/scm
-
-Tags: plucky, 25.04
-Architectures: amd64, arm32v7, arm64v8, ppc64le, riscv64, s390x
-GitCommit: ab3ae04e943ecb240a9691dfa1de219b4a3e32a0
-Directory: ubuntu/plucky
-
-Tags: questing-curl, 25.10-curl
-Architectures: amd64, arm32v7, arm64v8, ppc64le, s390x
-GitCommit: 99e7dc24c50c0a7be371ea9e6aed6134ce4cbfeb
-Directory: ubuntu/questing/curl
-
-Tags: questing-scm, 25.10-scm
-Architectures: amd64, arm32v7, arm64v8, ppc64le, s390x
-GitCommit: 99e7dc24c50c0a7be371ea9e6aed6134ce4cbfeb
-Directory: ubuntu/questing/scm
-
-Tags: questing, 25.10
-Architectures: amd64, arm32v7, arm64v8, ppc64le, s390x
-GitCommit: 99e7dc24c50c0a7be371ea9e6aed6134ce4cbfeb
-Directory: ubuntu/questing
 
 Tags: resolute-curl, 26.04-curl
 Architectures: amd64, arm32v7, arm64v8, ppc64le, s390x
@@ -151,5 +106,35 @@ Directory: ubuntu/resolute/scm
 
 Tags: resolute, 26.04
 Architectures: amd64, arm32v7, arm64v8, ppc64le, s390x
-GitCommit: 8330ca1d2319b779c8b7a8aa64bb40dbe568e1e2
+GitCommit: 5b1345eb26cb329b18b37ccd860f567f6eb9fa54
 Directory: ubuntu/resolute
+
+Tags: stonking-curl, 26.10-curl
+Architectures: amd64, arm32v7, arm64v8, ppc64le, s390x
+GitCommit: 5ae2506d6a74c9814762adc724c8a84564a0b2ca
+Directory: ubuntu/stonking/curl
+
+Tags: stonking-scm, 26.10-scm
+Architectures: amd64, arm32v7, arm64v8, ppc64le, s390x
+GitCommit: 5ae2506d6a74c9814762adc724c8a84564a0b2ca
+Directory: ubuntu/stonking/scm
+
+Tags: stonking, 26.10
+Architectures: amd64, arm32v7, arm64v8, ppc64le, s390x
+GitCommit: 5b1345eb26cb329b18b37ccd860f567f6eb9fa54
+Directory: ubuntu/stonking
+
+Tags: tenacious-curl, 27.04-curl
+Architectures: amd64, arm32v7, arm64v8, ppc64le, s390x
+GitCommit: db70a774dee07fa549731e3ebc5037af7c94e1dd
+Directory: ubuntu/tenacious/curl
+
+Tags: tenacious-scm, 27.04-scm
+Architectures: amd64, arm32v7, arm64v8, ppc64le, s390x
+GitCommit: db70a774dee07fa549731e3ebc5037af7c94e1dd
+Directory: ubuntu/tenacious/scm
+
+Tags: tenacious, 27.04
+Architectures: amd64, arm32v7, arm64v8, ppc64le, s390x
+GitCommit: db70a774dee07fa549731e3ebc5037af7c94e1dd
+Directory: ubuntu/tenacious

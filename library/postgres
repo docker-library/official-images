@@ -1,105 +1,105 @@
-# this file is generated via https://github.com/docker-library/postgres/blob/304578a4b447792df66768a25a54e2247b117e74/generate-stackbrew-library.sh
+# this file is generated via https://github.com/docker-library/postgres/blob/8f2ee71bed4f994e6ebd17593767b1caf1b87d77/generate-stackbrew-library.sh
 
 Maintainers: Tianon Gravi <admwiggin@gmail.com> (@tianon),
              Joseph Ferguson <yosifkit@gmail.com> (@yosifkit)
 GitRepo: https://github.com/docker-library/postgres.git
 
-Tags: 18.1, 18, latest, 18.1-trixie, 18-trixie, trixie
+Tags: 19.0, 19, latest, 19.0-trixie, 19-trixie, trixie
 Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
+GitCommit: 431640c75318610961eabb6417cd3ea8140c643f
+Directory: 19/trixie
+
+Tags: 19.0-bookworm, 19-bookworm, bookworm
+Architectures: amd64, arm32v7, arm64v8, i386, ppc64le
+GitCommit: 431640c75318610961eabb6417cd3ea8140c643f
+Directory: 19/bookworm
+
+Tags: 19.0-alpine3.25, 19-alpine3.25, alpine3.25, 19.0-alpine, 19-alpine, alpine
+Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
+GitCommit: d01214e73b32f5c9795c54fc70ee169fbb9ea03d
+Directory: 19/alpine3.25
+
+Tags: 19.0-alpine3.24, 19-alpine3.24, alpine3.24
+Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
+GitCommit: d01214e73b32f5c9795c54fc70ee169fbb9ea03d
+Directory: 19/alpine3.24
+
+Tags: 18.7, 18, 18.7-trixie, 18-trixie
+Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
+GitCommit: 31f4af9d429410ba4ad1f6e394daecd9ae7edfa7
 Directory: 18/trixie
 
-Tags: 18.1-bookworm, 18-bookworm, bookworm
-Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, mips64le, ppc64le, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
+Tags: 18.7-bookworm, 18-bookworm
+Architectures: amd64, arm32v7, arm64v8, i386, ppc64le
+GitCommit: 31f4af9d429410ba4ad1f6e394daecd9ae7edfa7
 Directory: 18/bookworm
 
-Tags: 18.1-alpine3.22, 18-alpine3.22, alpine3.22, 18.1-alpine, 18-alpine, alpine
+Tags: 18.7-alpine3.25, 18-alpine3.25, 18.7-alpine, 18-alpine
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
-Directory: 18/alpine3.22
+GitCommit: d01214e73b32f5c9795c54fc70ee169fbb9ea03d
+Directory: 18/alpine3.25
 
-Tags: 18.1-alpine3.21, 18-alpine3.21, alpine3.21
+Tags: 18.7-alpine3.24, 18-alpine3.24
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
-Directory: 18/alpine3.21
+GitCommit: d01214e73b32f5c9795c54fc70ee169fbb9ea03d
+Directory: 18/alpine3.24
 
-Tags: 17.7, 17, 17.7-trixie, 17-trixie
+Tags: 17.12, 17, 17.12-trixie, 17-trixie
 Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
+GitCommit: ac9627dcf544a8454f212a12ddeebfcdc0803d3e
 Directory: 17/trixie
 
-Tags: 17.7-bookworm, 17-bookworm
-Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, mips64le, ppc64le, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
+Tags: 17.12-bookworm, 17-bookworm
+Architectures: amd64, arm32v7, arm64v8, i386, ppc64le
+GitCommit: ac9627dcf544a8454f212a12ddeebfcdc0803d3e
 Directory: 17/bookworm
 
-Tags: 17.7-alpine3.22, 17-alpine3.22, 17.7-alpine, 17-alpine
+Tags: 17.12-alpine3.25, 17-alpine3.25, 17.12-alpine, 17-alpine
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
-Directory: 17/alpine3.22
+GitCommit: d01214e73b32f5c9795c54fc70ee169fbb9ea03d
+Directory: 17/alpine3.25
 
-Tags: 17.7-alpine3.21, 17-alpine3.21
+Tags: 17.12-alpine3.24, 17-alpine3.24
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
-Directory: 17/alpine3.21
+GitCommit: d01214e73b32f5c9795c54fc70ee169fbb9ea03d
+Directory: 17/alpine3.24
 
-Tags: 16.11, 16, 16.11-trixie, 16-trixie
+Tags: 16.16, 16, 16.16-trixie, 16-trixie
 Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
+GitCommit: ac9627dcf544a8454f212a12ddeebfcdc0803d3e
 Directory: 16/trixie
 
-Tags: 16.11-bookworm, 16-bookworm
-Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, mips64le, ppc64le, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
+Tags: 16.16-bookworm, 16-bookworm
+Architectures: amd64, arm32v7, arm64v8, i386, ppc64le
+GitCommit: ac9627dcf544a8454f212a12ddeebfcdc0803d3e
 Directory: 16/bookworm
 
-Tags: 16.11-alpine3.22, 16-alpine3.22, 16.11-alpine, 16-alpine
+Tags: 16.16-alpine3.25, 16-alpine3.25, 16.16-alpine, 16-alpine
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
-Directory: 16/alpine3.22
+GitCommit: d01214e73b32f5c9795c54fc70ee169fbb9ea03d
+Directory: 16/alpine3.25
 
-Tags: 16.11-alpine3.21, 16-alpine3.21
+Tags: 16.16-alpine3.24, 16-alpine3.24
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
-Directory: 16/alpine3.21
+GitCommit: d01214e73b32f5c9795c54fc70ee169fbb9ea03d
+Directory: 16/alpine3.24
 
-Tags: 15.15, 15, 15.15-trixie, 15-trixie
+Tags: 15.20, 15, 15.20-trixie, 15-trixie
 Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
+GitCommit: ac9627dcf544a8454f212a12ddeebfcdc0803d3e
 Directory: 15/trixie
 
-Tags: 15.15-bookworm, 15-bookworm
-Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, mips64le, ppc64le, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
+Tags: 15.20-bookworm, 15-bookworm
+Architectures: amd64, arm32v7, arm64v8, i386, ppc64le
+GitCommit: ac9627dcf544a8454f212a12ddeebfcdc0803d3e
 Directory: 15/bookworm
 
-Tags: 15.15-alpine3.22, 15-alpine3.22, 15.15-alpine, 15-alpine
+Tags: 15.20-alpine3.25, 15-alpine3.25, 15.20-alpine, 15-alpine
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
-Directory: 15/alpine3.22
+GitCommit: d01214e73b32f5c9795c54fc70ee169fbb9ea03d
+Directory: 15/alpine3.25
 
-Tags: 15.15-alpine3.21, 15-alpine3.21
+Tags: 15.20-alpine3.24, 15-alpine3.24
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
-Directory: 15/alpine3.21
-
-Tags: 14.20, 14, 14.20-trixie, 14-trixie
-Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
-Directory: 14/trixie
-
-Tags: 14.20-bookworm, 14-bookworm
-Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, mips64le, ppc64le, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
-Directory: 14/bookworm
-
-Tags: 14.20-alpine3.22, 14-alpine3.22, 14.20-alpine, 14-alpine
-Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
-Directory: 14/alpine3.22
-
-Tags: 14.20-alpine3.21, 14-alpine3.21
-Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 2925b19f45ceeb8ab8488eec226f2736abf297e1
-Directory: 14/alpine3.21
+GitCommit: d01214e73b32f5c9795c54fc70ee169fbb9ea03d
+Directory: 15/alpine3.24

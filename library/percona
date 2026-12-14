@@ -7,22 +7,32 @@ GitRepo: https://github.com/percona/percona-docker.git
 GitFetch: refs/heads/main
 Architectures: amd64
 
-Tags: 8.0.44-35-centos, 8.0-centos, 8-centos, 8.0.44-35, 8.0, 8, ps-8.0.44-35, ps-8.0, ps-8
-GitCommit: cb6b91407fb88415d55554bc103d6e9fb128e221
+Tags: 9.7.4-4, 9.7, 9, ps-9.7.4-4, ps-9.7, ps-9
+GitCommit: 552e990ea9a77115b02d0d9252e9ff70fa12fce6
+Directory: percona-server-9.x
+File: Dockerfile-dockerhub
+
+Tags: 8.0.46-37-centos, 8.0-centos, 8-centos, 8.0.46-37, 8.0, 8, ps-8.0.46-37, ps-8.0, ps-8
+GitCommit: be7be52aa71cf58828246b526bd3271379dbe42f
 Directory: percona-server-8.0
 File: Dockerfile-dockerhub
 
-Tags: psmdb-8.0.12, psmdb-8.0
-GitCommit: 725e757d51b83f0a0a9c3b5242f6be02066e0a9b
+Tags: psmdb-8.3.13, psmdb-8.3
+GitCommit: 70f8aa3fb5bfe1d1b3459b6b7ac787e570ec577e
+Directory: percona-server-mongodb-8.3
+File: Dockerfile-dockerhub
+
+Tags: psmdb-8.0.34, psmdb-8.0
+GitCommit: a999acac60a7156a13406ce64a4a9b55b1aa7f6a
 Directory: percona-server-mongodb-8.0
 File: Dockerfile-dockerhub
 
-Tags: psmdb-7.0.24, psmdb-7.0
-GitCommit: 725e757d51b83f0a0a9c3b5242f6be02066e0a9b
+Tags: psmdb-7.0.45, psmdb-7.0
+GitCommit: 0df2986b4b6cadfb24a08f5e854c3df5cad74839
 Directory: percona-server-mongodb-7.0
 File: Dockerfile-dockerhub
 
-Tags: psmdb-6.0.25, psmdb-6.0
-GitCommit: c37d7c35b5d3ddeacdf8b6c837e7735c14ace89b
+Tags: psmdb-6.0.29, psmdb-6.0
+GitCommit: c721e628d1427de4e03353c10d40611fe5bc1ad4
 Directory: percona-server-mongodb-6.0
 File: Dockerfile-dockerhub

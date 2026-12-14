@@ -38,6 +38,8 @@ uninterestingTarballContent=(
 	'var/lib/dnf/yumdb/'
 
 	# "b42ff584.0"
+	'etc/pki/ca-trust/extracted/'
+	'etc/pki/tls/certs/'
 	'etc/pki/tls/rootcerts/'
 
 	# "09/401f736622f2c9258d14388ebd47900bbab126"
@@ -95,32 +97,6 @@ export BASHBREW_LIBRARY="$PWD/oi/library"
 
 : "${BASHBREW_ARCH:=amd64}" # TODO something smarter with arches
 export BASHBREW_ARCH
-
-# TODO something less hacky than "git archive" hackery, like a "bashbrew archive" or "bashbrew context" or something
-template='
-	tempDir="$(mktemp -d)"
-	{{- "\n" -}}
-	{{- range $.Entries -}}
-		{{- $arch := .HasArchitecture arch | ternary arch (.Architectures | first) -}}
-		{{- /* cannot replace ArchDockerFroms with bashbrew fetch or the arch selector logic has to be duplicated 🥹*/ -}}
-		{{- $froms := $.ArchDockerFroms $arch . -}}
-		{{- $outDir := join "_" $.RepoName (.Tags | last) -}}
-		git -C "{{ gitCache }}" archive --format=tar
-		{{- " " -}}
-		{{- "--prefix=" -}}
-		{{- $outDir -}}
-		{{- "/" -}}
-		{{- " " -}}
-		{{- .ArchGitCommit $arch -}}
-		{{- ":" -}}
-		{{- $dir := .ArchDirectory $arch -}}
-		{{- (eq $dir ".") | ternary "" $dir -}}
-		{{- "\n" -}}
-		mkdir -p "$tempDir/{{- $outDir -}}" && echo "{{- .ArchBuilder $arch -}}" > "$tempDir/{{- $outDir -}}/.bashbrew-builder" && echo "{{- .ArchFile $arch -}}" > "$tempDir/{{- $outDir -}}/.bashbrew-file"
-		{{- "\n" -}}
-	{{- end -}}
-	tar -cC "$tempDir" . && rm -rf "$tempDir"
-'
 
 _tar-t() {
 	tar -t "$@" \
@@ -339,7 +315,31 @@ templateLastTags='
 
 _metadata-files() {
 	if [ "$#" -gt 0 ]; then
-		bashbrew list "$@" 2>>temp/_bashbrew.err | sort -uV > temp/_bashbrew-list || :
+		# a "bashbrew list" where each shared tag also lists every architecture it ends up with (duplicates intentionally kept), so a shared tag that quietly loses images (Linux moves to a new version but Windows does not, for example) shows up as a change to the tag itself instead of only in stanzas that are not part of the diff
+		sharedTagArches="$(
+			bashbrew cat --format '
+				{{- range $e := .Manifest.Entries -}}
+					{{- range $t := $e.SharedTags -}}
+						[
+							{{- join ":" $.RepoName $t | json -}} ,
+							{{- /* the first tag of the stanza is ignored by the "jq" below, but has to stay in the output so "sort -u" can drop the copies bashbrew prints per argument naming the same repo without also dropping two stanzas that otherwise look identical (two Windows versions under one shared tag, for example) */ -}}
+							{{- $e.Tags | first | json -}} ,
+							{{- $e.Architectures | json -}}
+						]
+						{{- "\n" -}}
+					{{- end -}}
+				{{- end -}}
+			' "$@" 2>>temp/_bashbrew.err \
+				| sort -u \
+				| jq --null-input 'reduce inputs as [ $tag, $_, $arches ] ({}; .[$tag] += $arches)'
+		)" || :
+		bashbrew list "$@" 2>>temp/_bashbrew.err \
+			| sort -uV \
+			| jq --raw-input --raw-output --argjson sharedTagArches "$sharedTagArches" '
+				. as $tag
+				| $sharedTagArches[$tag]
+				| if . then "\($tag) -- \(sort | join(", "))" else $tag end
+			' > temp/_bashbrew-list || :
 
 		bashbrew cat --format '{{ range .Entries }}{{ range .Architectures }}{{ . }}{{ "\n" }}{{ end }}{{ end }}' "$@" 2>>temp/_bashbrew.err | sort -u > temp/_bashbrew-arches || :
 
@@ -359,7 +359,49 @@ _metadata-files() {
 		# oci images can't be fetched with ArchDockerFroms
 		# todo: use each first arch instead of current arch
 		bashbrew fetch --arch-filter "$@"
-		script="$(bashbrew cat --format "$template" "$@")"
+
+		gitCache="$(bashbrew cat --format '{{ gitCache }}' <(echo 'Maintainers: empty hack (@example)'))"
+
+		# TODO something less hacky than "git archive" hackery, like a "bashbrew archive" or "bashbrew context" or something
+		# bashbrew doesn't have something like jq's "@sh" so let's just output JSON and let jq parse it instead
+		# one JSON array of entries per repo (bashbrew re-executes this whole template per repo in "$@")
+		json="$(bashbrew cat --format '
+			[
+				{{- range $i, $e := $.Entries -}}
+					{{- if $i -}} , {{- end -}}
+					{{- $arch := $e.HasArchitecture arch | ternary arch ($e.Architectures | first) -}}
+					{{- /* cannot replace ArchDockerFroms with bashbrew fetch or the arch selector logic has to be duplicated 🥹*/ -}}
+					{{- $froms := $.ArchDockerFroms $arch $e -}}
+					{{- $outDir := join "_" $.RepoName ($e.Tags | last) -}}
+					{{- $dir := $e.ArchDirectory $arch -}}
+					{
+						"outDir": {{ $outDir | json }},
+						"gitCommit": {{ $e.ArchGitCommit $arch | json }},
+						"dir": {{ (eq $dir ".") | ternary "" $dir | json }},
+						"builder": {{ $e.ArchBuilder $arch | json }},
+						"file": {{ $e.ArchFile $arch | json }}
+					}
+				{{- end -}}
+			]
+		' "$@")"
+
+		script="$(
+			jq <<<"$json" --raw-output '
+				"tempDir=\"$(mktemp -d)\"",
+				(
+					.[]
+					| @sh "git -C \"$gitCache\" archive --format=tar --prefix=\(.outDir + "/") \(.gitCommit + ":" + .dir)",
+						@sh "mkdir -p \"$tempDir\"/\(.outDir)",
+						@sh "echo \(.builder) > \"$tempDir\"/\(.outDir)/.bashbrew-builder",
+						@sh "echo \(.file) > \"$tempDir\"/\(.outDir)/.bashbrew-file",
+						empty
+				),
+				"tar -cC \"$tempDir\" .",
+				"rm -rf \"$tempDir\"",
+				empty
+			'
+		)"
+
 		mkdir tar
 		( eval "$script" | tar -xiC tar )
 		copy-tar tar temp

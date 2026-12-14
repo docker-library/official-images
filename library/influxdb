@@ -1,31 +1,53 @@
 Maintainers: Brandon Pfeifer <bpfeifer@influxdata.com> (@bnpfeife),
              Devan Benz <dbenz@influxdata.com> (@devanbenz),
              Geoffrey Wossum <gwossum@influxdata.com> (@gwossum),
-             Michael Gattozzi <mgattozzi@influxdata.com> (@mgattozzi),
              Praveenkumar Hemakumar <pkumar@influxdata.com> (@praveen-influx),
-             Trevor Hilton <thilton@influxdata.com> (@hiltontj),
-             Wayne Warren <wwarren@influxdata.com> (@waynr)
+             Trevor Hilton <thilton@influxdata.com> (@hiltontj)
 GitRepo: https://github.com/influxdata/influxdata-docker
-GitCommit: 222eeaf138af2b69f346b8579816dcab39f00935
+GitCommit: 43cac518e9d4fe488b10dd95fb06b28257fcbf3b
 
-Tags: 1.12, 1.12.2
+Tags: 1.13, 1.13.2
+Architectures: amd64, arm64v8
+Directory: influxdb/1.13
+
+Tags: 1.13-alpine, 1.13.2-alpine
+Architectures: amd64, arm64v8
+Directory: influxdb/1.13/alpine
+
+Tags: 1.13-data, 1.13.2-data
+Directory: influxdb/1.13/data
+
+Tags: 1.13-data-alpine, 1.13.2-data-alpine
+Directory: influxdb/1.13/data/alpine
+
+Tags: 1.13-meta, 1.13.2-meta
+Directory: influxdb/1.13/meta
+
+Tags: 1.13-meta-alpine, 1.13.2-meta-alpine
+Directory: influxdb/1.13/meta/alpine
+
+Tags: 1.12, 1.12.4
 Architectures: amd64, arm64v8
 Directory: influxdb/1.12
 
-Tags: 1.12-alpine, 1.12.2-alpine
+Tags: 1.12-alpine, 1.12.4-alpine
 Architectures: amd64, arm64v8
 Directory: influxdb/1.12/alpine
 
-Tags: 1.12-data, 1.12.2-data
+Tags: 1.12-data, 1.12.5-data, data
+GitCommit: 11f8d2272acf3de3ad4558f74ebc0647b816bb7b
 Directory: influxdb/1.12/data
 
-Tags: 1.12-data-alpine, 1.12.2-data-alpine
+Tags: 1.12-data-alpine, 1.12.5-data-alpine, data-alpine
+GitCommit: 43cac518e9d4fe488b10dd95fb06b28257fcbf3b
 Directory: influxdb/1.12/data/alpine
 
-Tags: 1.12-meta, 1.12.2-meta
+Tags: 1.12-meta, 1.12.5-meta, meta
+GitCommit: 11f8d2272acf3de3ad4558f74ebc0647b816bb7b
 Directory: influxdb/1.12/meta
 
-Tags: 1.12-meta-alpine, 1.12.2-meta-alpine
+Tags: 1.12-meta-alpine, 1.12.5-meta-alpine, meta-alpine
+GitCommit: 43cac518e9d4fe488b10dd95fb06b28257fcbf3b
 Directory: influxdb/1.12/meta/alpine
 
 Tags: 1.11, 1.11.8
@@ -36,30 +58,50 @@ Tags: 1.11-alpine, 1.11.8-alpine
 Architectures: amd64, arm64v8
 Directory: influxdb/1.11/alpine
 
-Tags: 1.11-data, 1.11.9-data
+Tags: 1.11-data, 1.11.10-data
+GitCommit: 432c80f99511255dfeaa47c4c3b01906d27b5325
 Directory: influxdb/1.11/data
 
-Tags: 1.11-data-alpine, 1.11.9-data-alpine
+Tags: 1.11-data-alpine, 1.11.10-data-alpine
+GitCommit: 43cac518e9d4fe488b10dd95fb06b28257fcbf3b
 Directory: influxdb/1.11/data/alpine
 
-Tags: 1.11-meta, 1.11.9-meta
+Tags: 1.11-meta, 1.11.10-meta
+GitCommit: 432c80f99511255dfeaa47c4c3b01906d27b5325
 Directory: influxdb/1.11/meta
 
-Tags: 1.11-meta-alpine, 1.11.9-meta-alpine
+Tags: 1.11-meta-alpine, 1.11.10-meta-alpine
+GitCommit: 43cac518e9d4fe488b10dd95fb06b28257fcbf3b
 Directory: influxdb/1.11/meta/alpine
 
-Tags: 2, 2.7, 2.7.12, latest
+Tags: 2.9, 2.9.1
 Architectures: amd64, arm64v8
-Directory: influxdb/2.7
+Directory: influxdb/2.9
 
-Tags: 2-alpine, 2.7-alpine, 2.7.12-alpine, alpine
+Tags: 2.9-alpine, 2.9.1-alpine
 Architectures: amd64, arm64v8
-Directory: influxdb/2.7/alpine
+Directory: influxdb/2.9/alpine
 
-Tags: 3-core, 3.7-core, 3.7.0-core, core
+Tags: 2, 2.10, 2.10.3, latest
 Architectures: amd64, arm64v8
-Directory: influxdb/3.7-core
+Directory: influxdb/2.10
 
-Tags: 3-enterprise, 3.7-enterprise, 3.7.0-enterprise, enterprise
+Tags: 2-alpine, 2.10-alpine, 2.10.3-alpine, alpine
 Architectures: amd64, arm64v8
-Directory: influxdb/3.7-enterprise
+Directory: influxdb/2.10/alpine
+
+Tags: 3.11-core, 3.11.10-core
+Architectures: amd64, arm64v8
+Directory: influxdb/3.11-core
+
+Tags: 3.11-enterprise, 3.11.10-enterprise
+Architectures: amd64, arm64v8
+Directory: influxdb/3.11-enterprise
+
+Tags: 3-core, 3.12-core, 3.12.3-core, core
+Architectures: amd64, arm64v8
+Directory: influxdb/3.12-core
+
+Tags: 3-enterprise, 3.12-enterprise, 3.12.3-enterprise, enterprise
+Architectures: amd64, arm64v8
+Directory: influxdb/3.12-enterprise
