@@ -123,9 +123,9 @@ imageTests+=(
 		mongo-tls-auth
 	'
 	[monica]='
-		monica-cli
-		monica-cli-mysql8
-		monica-cli-mariadb10
+		monica-cli-mariadb
+		monica-cli-postgres
+		monica-cli-sqlite
 	'
 	[monica:apache]='
 		monica-apache-run
