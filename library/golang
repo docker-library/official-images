@@ -6,6 +6,59 @@ Maintainers: Tianon Gravi <admwiggin@gmail.com> (@tianon),
 GitRepo: https://github.com/docker-library/golang.git
 Builder: buildkit
 
+Tags: 1.28rc1-trixie, 1.28-rc-trixie
+SharedTags: 1.28rc1, 1.28-rc
+Architectures: amd64, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
+GitCommit: 940903f21312875ba1ba0f2dc3a7d5a2c27fac32
+Directory: 1.28-rc/trixie
+
+Tags: 1.28rc1-bookworm, 1.28-rc-bookworm
+Architectures: amd64, arm32v7, arm64v8, i386, ppc64le
+GitCommit: 940903f21312875ba1ba0f2dc3a7d5a2c27fac32
+Directory: 1.28-rc/bookworm
+
+Tags: 1.28rc1-alpine3.25, 1.28-rc-alpine3.25, 1.28rc1-alpine, 1.28-rc-alpine
+Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
+GitCommit: 940903f21312875ba1ba0f2dc3a7d5a2c27fac32
+Directory: 1.28-rc/alpine3.25
+
+Tags: 1.28rc1-alpine3.24, 1.28-rc-alpine3.24
+Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
+GitCommit: 940903f21312875ba1ba0f2dc3a7d5a2c27fac32
+Directory: 1.28-rc/alpine3.24
+
+Tags: 1.28rc1-windowsservercore-ltsc2025, 1.28-rc-windowsservercore-ltsc2025
+SharedTags: 1.28rc1-windowsservercore, 1.28-rc-windowsservercore, 1.28rc1, 1.28-rc
+Architectures: windows-amd64
+GitCommit: 940903f21312875ba1ba0f2dc3a7d5a2c27fac32
+Directory: 1.28-rc/windows/windowsservercore-ltsc2025
+Builder: classic
+Constraints: windowsservercore-ltsc2025
+
+Tags: 1.28rc1-windowsservercore-ltsc2022, 1.28-rc-windowsservercore-ltsc2022
+SharedTags: 1.28rc1-windowsservercore, 1.28-rc-windowsservercore, 1.28rc1, 1.28-rc
+Architectures: windows-amd64
+GitCommit: 940903f21312875ba1ba0f2dc3a7d5a2c27fac32
+Directory: 1.28-rc/windows/windowsservercore-ltsc2022
+Builder: classic
+Constraints: windowsservercore-ltsc2022
+
+Tags: 1.28rc1-nanoserver-ltsc2025, 1.28-rc-nanoserver-ltsc2025
+SharedTags: 1.28rc1-nanoserver, 1.28-rc-nanoserver
+Architectures: windows-amd64
+GitCommit: 940903f21312875ba1ba0f2dc3a7d5a2c27fac32
+Directory: 1.28-rc/windows/nanoserver-ltsc2025
+Builder: classic
+Constraints: nanoserver-ltsc2025, windowsservercore-ltsc2025
+
+Tags: 1.28rc1-nanoserver-ltsc2022, 1.28-rc-nanoserver-ltsc2022
+SharedTags: 1.28rc1-nanoserver, 1.28-rc-nanoserver
+Architectures: windows-amd64
+GitCommit: 940903f21312875ba1ba0f2dc3a7d5a2c27fac32
+Directory: 1.28-rc/windows/nanoserver-ltsc2022
+Builder: classic
+Constraints: nanoserver-ltsc2022, windowsservercore-ltsc2022
+
 Tags: 1.27.5-trixie, 1.27-trixie, 1-trixie, trixie
 SharedTags: 1.27.5, 1.27, 1, latest
 Architectures: amd64, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
