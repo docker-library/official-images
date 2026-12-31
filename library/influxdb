@@ -4,104 +4,88 @@ Maintainers: Brandon Pfeifer <bpfeifer@influxdata.com> (@bnpfeife),
              Praveenkumar Hemakumar <pkumar@influxdata.com> (@praveen-influx),
              Trevor Hilton <thilton@influxdata.com> (@hiltontj)
 GitRepo: https://github.com/influxdata/influxdata-docker
-GitCommit: 129b84f0088aa9bf24bccff6a011fb6717b701aa
+GitCommit: 79f79f53daa2d03eeae125d64ae6dc8b2dbe90d1
 
-Tags: 1.13, 1.13.1
+Tags: 1.13, 1.13.2
 Architectures: amd64, arm64v8
 Directory: influxdb/1.13
 
-Tags: 1.13-alpine, 1.13.1-alpine
+Tags: 1.13-alpine, 1.13.2-alpine
 Architectures: amd64, arm64v8
 Directory: influxdb/1.13/alpine
 
-Tags: 1.13-data, 1.13.1-data
+Tags: 1.13-data, 1.13.2-data
 Directory: influxdb/1.13/data
 
-Tags: 1.13-data-alpine, 1.13.1-data-alpine
+Tags: 1.13-data-alpine, 1.13.2-data-alpine
 Directory: influxdb/1.13/data/alpine
 
-Tags: 1.13-meta, 1.13.1-meta
+Tags: 1.13-meta, 1.13.2-meta
 Directory: influxdb/1.13/meta
 
-Tags: 1.13-meta-alpine, 1.13.1-meta-alpine
+Tags: 1.13-meta-alpine, 1.13.2-meta-alpine
 Directory: influxdb/1.13/meta/alpine
 
-Tags: 1.12, 1.12.4
-Architectures: amd64, arm64v8
-Directory: influxdb/1.12
-
-Tags: 1.12-alpine, 1.12.4-alpine
-Architectures: amd64, arm64v8
-Directory: influxdb/1.12/alpine
-
-Tags: 1.12-data, 1.12.4-data, data
+Tags: 1.12-data, 1.12.5-data, data
+GitCommit: 11f8d2272acf3de3ad4558f74ebc0647b816bb7b
 Directory: influxdb/1.12/data
 
-Tags: 1.12-data-alpine, 1.12.4-data-alpine, data-alpine
+Tags: 1.12-data-alpine, 1.12.5-data-alpine, data-alpine
+GitCommit: 43cac518e9d4fe488b10dd95fb06b28257fcbf3b
 Directory: influxdb/1.12/data/alpine
 
-Tags: 1.12-meta, 1.12.4-meta, meta
+Tags: 1.12-meta, 1.12.5-meta, meta
+GitCommit: 11f8d2272acf3de3ad4558f74ebc0647b816bb7b
 Directory: influxdb/1.12/meta
 
-Tags: 1.12-meta-alpine, 1.12.4-meta-alpine, meta-alpine
+Tags: 1.12-meta-alpine, 1.12.5-meta-alpine, meta-alpine
+GitCommit: 43cac518e9d4fe488b10dd95fb06b28257fcbf3b
 Directory: influxdb/1.12/meta/alpine
 
-Tags: 1.11, 1.11.8
-Architectures: amd64, arm64v8
-Directory: influxdb/1.11
-
-Tags: 1.11-alpine, 1.11.8-alpine
-Architectures: amd64, arm64v8
-Directory: influxdb/1.11/alpine
-
-Tags: 1.11-data, 1.11.9-data
+Tags: 1.11-data, 1.11.10-data
+GitCommit: 432c80f99511255dfeaa47c4c3b01906d27b5325
 Directory: influxdb/1.11/data
 
-Tags: 1.11-data-alpine, 1.11.9-data-alpine
+Tags: 1.11-data-alpine, 1.11.10-data-alpine
+GitCommit: 43cac518e9d4fe488b10dd95fb06b28257fcbf3b
 Directory: influxdb/1.11/data/alpine
 
-Tags: 1.11-meta, 1.11.9-meta
+Tags: 1.11-meta, 1.11.10-meta
+GitCommit: 432c80f99511255dfeaa47c4c3b01906d27b5325
 Directory: influxdb/1.11/meta
 
-Tags: 1.11-meta-alpine, 1.11.9-meta-alpine
+Tags: 1.11-meta-alpine, 1.11.10-meta-alpine
+GitCommit: 43cac518e9d4fe488b10dd95fb06b28257fcbf3b
 Directory: influxdb/1.11/meta/alpine
 
-Tags: 2.8, 2.8.0
-Architectures: amd64, arm64v8
-Directory: influxdb/2.8
-
-Tags: 2.8-alpine, 2.8.0-alpine
-Architectures: amd64, arm64v8
-Directory: influxdb/2.8/alpine
-
-Tags: 2, 2.9, 2.9.1, latest
+Tags: 2.9, 2.9.1
 Architectures: amd64, arm64v8
 Directory: influxdb/2.9
 
-Tags: 2-alpine, 2.9-alpine, 2.9.1-alpine, alpine
+Tags: 2.9-alpine, 2.9.1-alpine
 Architectures: amd64, arm64v8
 Directory: influxdb/2.9/alpine
 
-Tags: 3.9-core, 3.9.13-core
+Tags: 2, 2.10, 2.10.3, latest
 Architectures: amd64, arm64v8
-Directory: influxdb/3.9-core
+Directory: influxdb/2.10
 
-Tags: 3.9-enterprise, 3.9.13-enterprise
+Tags: 2-alpine, 2.10-alpine, 2.10.3-alpine, alpine
 Architectures: amd64, arm64v8
-Directory: influxdb/3.9-enterprise
+Directory: influxdb/2.10/alpine
 
-Tags: 3.10-core, 3.10.6-core
-Architectures: amd64, arm64v8
-Directory: influxdb/3.10-core
-
-Tags: 3.10-enterprise, 3.10.6-enterprise
-Architectures: amd64, arm64v8
-Directory: influxdb/3.10-enterprise
-
-Tags: 3-core, 3.11-core, 3.11.5-core, core
+Tags: 3.11-core, 3.11.11-core
 Architectures: amd64, arm64v8
 Directory: influxdb/3.11-core
 
-Tags: 3-enterprise, 3.11-enterprise, 3.11.5-enterprise, enterprise
+Tags: 3.11-enterprise, 3.11.11-enterprise
 Architectures: amd64, arm64v8
 Directory: influxdb/3.11-enterprise
+
+Tags: 3-core, 3.12-core, 3.12.4-core, core
+Architectures: amd64, arm64v8
+Directory: influxdb/3.12-core
+
+Tags: 3-enterprise, 3.12-enterprise, 3.12.4-enterprise, enterprise
+Architectures: amd64, arm64v8
+Directory: influxdb/3.12-enterprise
